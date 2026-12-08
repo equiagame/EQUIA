@@ -1,0 +1,16 @@
+# Render.com (Blueprint): crea el servidor online del juego a partir del Dockerfile. Plan gratuito.
+# Los datos (cuentas, partidas en la nube, rangos, torre) van a la base de datos de Neon (DATABASE_URL),
+# asi que no se pierden aunque Render se duerma o se reinicie.
+services:
+  - type: web
+    name: equia
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATABASE_URL        # cadena de conexion de Neon (postgresql://...)
+        sync: false
+      - key: GOOGLE_CLIENT_ID    # ID de cliente OAuth de Google (....apps.googleusercontent.com)
+        sync: false
+      - key: ALLOWED_ORIGINS     # la web del juego, p. ej. https://tunombre.github.io
+        sync: false

@@ -1,0 +1,13 @@
+# lo que NO se sube al publicar: tus datos online locales, documentos de diseno y arte original
+data/
+.claude/
+*.pdf
+*.bat
+LEEME.txt
+PUBLICAR.txt
+mundo-nuevo.png
+mapa-cuatro-tierras.png
+Cora/
+Lena/
+**/__pycache__/
+_respaldo_sprites_bordes/

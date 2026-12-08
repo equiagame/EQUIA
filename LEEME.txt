@@ -1,0 +1,686 @@
+=====================================================
+   EQUIA - Ecos de Leyenda
+=====================================================
+
+COMO JUGAR
+----------
+1. Haz doble clic en JUGAR.bat
+   (se abre el servidor y el juego en tu navegador)
+2. Para cerrar el juego, cierra la ventana negra del servidor.
+
+Necesitas Python 3 instalado (ya lo tienes en este PC).
+
+CONTROLES
+---------
+  Flechas / WASD ..... moverse por menus y por el mapa
+  Z / Espacio / Enter  aceptar, hablar, interactuar
+  X / Esc / Retroceso  volver, abrir el menu en el mapa
+  Shift (mantener) ... correr
+  F11 ................ pantalla completa
+  Raton .............. tambien funciona en todos los menus
+  Movil/tablet ....... aparecen botones tactiles en pantalla
+
+EQUIA AMPLIADO (12 pueblos, 8 gimnasios en orden, misiones)
+------------------------------------------------------------
+La historia es la misma, pero el mundo es mucho mas grande (unas
+14-18 horas de juego). Pueblos y ciudades:
+  Pueblo Brote · Aldea Robledal (nueva, entre la Ruta Musgo y el
+  Bosque) · Puerto Ceniza · Aldea Albor, Aldea Velo, Aldea Cauce y
+  Forja Brasa (Las Cuatro Tierras) · Cala Brisa (costa) · Piedrahonda
+  (pueblo entre ruinas) · Refugio Cumbre (montana) · Villa Escarcha
+  (nieve) · Ciudad Concordia (la gran ciudad del Consejo).
+Rutas y zonas nuevas: Ruta Salitre, Gruta del agua quieta (secreta),
+Dunas de Azahar, Ruinas del primer faro (2 niveles), Caldera Roja
+(volcan), Santuario del Alba (Luz), Soto Umbrio (Sombra), Paso de la
+Escarcha, Ladera Helada y Ruta del Deshielo.
+TODAS LAS CASAS SE PUEDEN VISITAR (69 interiores): casas con muebles
+segun el pueblo, tiendas, centros de reposo, museo de dos plantas,
+biblioteca con sala de archivos, laboratorio, escuela de entrenadores,
+centro de intercambio, santuarios, casas abandonadas con secretos...
+Vecinos con su propia historia, ecos domesticos, objetos escondidos
+(un destello en el suelo) y dialogos que cambian con tus medallas y
+con la historia.
+LA GUERRA: 22 documentos (cartas, diarios, fotos, libros,
+inscripciones) cuentan lo que paso hace cien anos desde muchas
+orillas. Se guardan en el DIARIO. Algunos dan pistas de zonas ocultas.
+
+GIMNASIOS Y MEDALLAS
+--------------------
+Se ganan EN ORDEN (cada uno pide la medalla anterior) y casi todos
+piden antes un acontecimiento distinto:
+  1 Bicho    Aldea Robledal ............ Nv 12-15  (abierto)
+  2 Luz      Aldea Albor ............... Nv 19-23  (lee antes la oracion
+             del Santuario del Alba)
+  3 Sombra   Aldea Velo ................ Nv 26-30  (busca a Lior en
+             el Soto Umbrio, el hermano de Noe)
+  4 Arena    Aldea Cauce ............... Nv 33-37  (encuentra a Samira
+             en las ruinas de Piedrahonda)
+  5 Viento   Cala Brisa ................ Nv 40-44  (el naufragio de La
+             Gaviota, despues de la crecida)
+  6 Acero    Forja Brasa ............... Nv 47-51  (busca a Fermin en
+             la Caldera Roja)
+  7 Hielo    Villa Escarcha ............ Nv 54-58  (vence a Ivo en la
+             cima del Risco Alto)
+  8 Psiquico Ciudad Concordia .......... Nv 62-65  (tras la ultima
+             campana)
+  Liga de Equia (Ciudad Corona): 4 altos mandos Nv 66-74 y el campeon.
+ORDEN DE LA HISTORIA: los cuatro primeros gimnasios se ganan en las
+semanas antes del homenaje (el dia del homenaje llega cuando tienes
+4 medallas). La crisis del dique dura tres dias y no te obliga a
+viajar. En los seis dias tras la crecida: Viento, Acero y Hielo. Tras
+la audiencia: Psiquico y la Liga. El Risco Alto y la Caldera piden 5
+medallas y la ultima campana 7. Los lideres avanzados llevan objetos equipados.
+MISIONES (menu de pausa): objetivo principal, proximo destino, el
+gimnasio que toca y lo que falta para abrirlo, misiones secundarias
+(con recompensas) y completadas. El objetivo sale como una estrella
+en el minimapa.
+MAPA (menu de pausa, js/mapa_region.js): mapa ilustrado de EQUIA (mar,
+costa, rios, lago, bosques, montanas nevadas, desierto, volcan, el
+brillo del Alba, la niebla del Soto, el faro, rosa de los vientos y
+marco). Lo que aun no has descubierto esta bajo nubes. Cada lugar tiene
+su icono (pueblo, ciudad, ruta, cueva, ruinas) y los gimnasios su
+medalla. VOLAR: elige en la lista (o haz clic en el mapa) cualquier
+zona que ya hayas visitado y vuelas alli al momento (desde el
+exterior o desde una casa). Tambien hay barcas entre Cala Brisa y
+Puerto Ceniza.
+RESERVA DE ECOS: al elegir un eco sale Mover / Datos / Volver. Datos
+muestra su ficha completa (estadisticas, rasgo, objeto, EXP y poderes).
+DIARIO (menu de pausa): documentos leidos, objetos clave y huevos.
+PROLOGO: al salir de casa de Alma se ve, sobre el faro, la lucha de
+Aurevia y Umbroscen, animados (sprites/legendarios, hechos a partir de
+tus tres poses): Aurevia aletea, carga y cae en picado; Umbroscen
+respira, se agazapa, salta y ruge; los dos retroceden al recibir los
+golpes. Hay estelas, rayos que chocan, ondas de choque y destellos que
+tinen la noche y el mar (A para saltarla tras 2 s). Durante
+todo el prologo la lucha sigue al fondo, al otro lado de la bahia.
+SUBIR DE NIVEL: aparece un panel con cada estadistica (PS, Ataque,
+Defensa, At. Esp., Def. Esp. y Velocidad): valor anterior, nuevo y
+cuanto sube. Si el eco va a aprender un ataque y ya conoce 4, eliges
+cual olvidar viendo los datos de los dos (o decides no aprenderlo:
+seguira disponible en la FORJA). Tambien funciona con la Fruta Eco.
+ECOS DE LUZ Y ACERO (js/ecos_luz_acero.js, del PDF EQUIA-Luz-Acero):
+25 familias nuevas de 3 etapas (9 de Luz y 16 de Acero) con sus
+estadisticas y niveles de evolucion del PDF, una habilidad distinta en
+cada etapa (cambia al evolucionar), ataques por nivel y sprites
+animados (quieto, pose de accion con destellos o chispas, quieto).
+No se anadieron por diseno: Chisparin, Hojitoz y Cantorin.
+Donde viven: Ruta Musgo, Robledal y Bosque (Limicota, Malurin, Abanicoz,
+Mielun, Azulejoz); Ruta Salitre (Copelia, Salpetin, Alevuela, Aguijin,
+Mantilla); Gruta del agua quieta (Puntazul, Cofrillo, Pepitinta);
+Cuenca Baja (Dedaluz, Chaplin, Tintagota); Galerias del Dique
+(Hocimiel, Kentrito); ruinas del primer faro y Caldera Roja (Yelmito,
+Sulfurin); Albor y Santuario del Alba (Ampolin); Risco Alto, Paso,
+Ladera y Deshielo (Ganchito, Miraboc, Nivipata, Felparin).
+Fermin (Gimnasio Acero) usa ahora Yelmito, Sulfurin y Felparin, y
+Albina (Gimnasio Luz) a Ampolin.
+VIDA 2.5D EN COMBATE (js/vida_ecos.js): de cada sprite se calcula su
+volumen (a partir de la silueta y del dibujo) y una luz que se mueve
+despacio le pone un borde iluminado y sombra al otro lado y abajo, sin
+cambiar sus colores. En reposo los ecos respiran, se balancean y
+ondulan (colas, alas, pelo); los que vuelan o flotan suben y bajan y su
+sombra cambia. Los ataques conservan el relieve.
+ESCENAS VIVAS (js/escenas_vivas.js):
+- Quien habla aparece: si en una escena habla alguien de la historia
+  (Ivo, el profesor, los lideres, Cora, Lena, Reme...) y no esta a la
+  vista, entra andando hasta ti antes de hablar, se queda mientras dura
+  la escena y se marcha al terminar. Si te habla desde lejos (Ivo al
+  otro lado del puente roto) aparece a lo lejos. Se pasa {lejos:true}
+  o {sinActor:true} como tercer parametro de G.say para casos asi.
+- Quien llega o se va en mitad de la historia ya no aparece ni
+  desaparece de golpe: entra por la puerta mas cercana y camina hasta
+  su sitio, o se desvanece. Ivo sale andando del laboratorio, Damian
+  sale por la puerta de casa y Nora echa a correr de verdad.
+- Lo que cuenta el narrador se ve: derrumbes (grieta, piedras, polvo),
+  el agua que entra, campanas que vibran (las del santuario), el
+  legendario que abre los ojos o se marcha volando, la radio, golpes en
+  la puerta, pasos que hacen temblar el suelo, la noche, el amanecer,
+  tu eco que tiembla, se escapa o te reconoce, el barquero que se
+  desvanece... (reglas en REGLAS, dentro del archivo).
+- Arreglado: las sacudidas de la historia (Shake) no se veian en el
+  mapa, solo en combate.
+- Revision de errores: se habla con todos los personajes de los 113
+  mapas en 20 momentos de la historia y con los dos bandos (unas 17.000
+  conversaciones), mas carteles, disparadores y puertas: sin fallos ni
+  textos rotos.
+ALTA RESOLUCION: el juego usa coordenadas de 480x270, pero dibuja en un
+lienzo 2 veces mayor (3 en pantallas muy grandes; ver SS en js/core.js).
+Mapas y textos se ven igual de nitidos y los sprites de los ecos se
+muestran con todo su detalle en vez de reducirse a pocos pixeles.
+TAMANOS DE LOS SPRITES: cada etapa de cada eco tiene en sprites.json una
+"scale" calculada para que los ecos de una misma etapa se vean de un
+tamano parecido en combate (con algo de variacion natural), cada
+evolucion se vea mas grande que la anterior (al menos un 12 %) y
+ningun fotograma se salga de su celda de 192x192. Si anades un eco
+nuevo, ajusta su "scale" igual (scratchpad ajustar_tamanos.py).
+ECOS DE DRAGON Y NORMAL (js/ecos_dragon_normal.js, del PDF
+EQUIA-7-lineas-Dragon-Normal): 7 familias de 3 etapas. Dragon:
+Sierpita, Calderinix, Muesquin y Morulin. Normal: Musguito, Silbita y
+Foseta. Usan la animacion del PDF (reposo, preparacion, accion y
+preparacion). Estadisticas, niveles de evolucion, una habilidad por
+etapa y ataques por nivel nuevos, en la escala del resto.
+Donde viven: Musguito, Silbita y Foseta en Ruta Musgo, Robledal y
+Bosque (Silbita tambien en las Dunas y Foseta en el Paso); Sierpita en
+el Risco, el Paso, el Deshielo y la Ruta Salitre; Calderinix en la
+Caldera Roja, la Forja y las Galerias; Muesquin en las Dunas, las
+Cuatro Tierras y el Deshielo; Morulin en la Gruta, la Cuenca Baja y la
+Ruta Salitre.
+ENCUENTROS DE LA HISTORIA (js/encuentros.js): los personajes con los
+que hay que hablar para avanzar (Ivo en Pueblo Brote, Robledal, las
+Galerias, Piedrahonda, la Ladera, el Risco, el faro y Concordia; el
+profesor en el archivo; Noe, Samira, Cefira, Fermin y los aprendices de
+los gimnasios cerrados) te ven al acercarte («!»), caminan hasta ti y
+empiezan a hablar o a combatir. Solo una vez por cada paso de la
+historia y solo si pueden llegar hasta ti (no a traves de paredes);
+despues vuelven a su sitio. Los RIVALES (combates) solo vienen a por
+ti cuando llegas a su zona desde otro sitio: al cargar la partida, al
+reaparecer tras perder o al curarte en una casa del mismo pueblo no
+vienen solos (puedes prepararte y retarlos hablando con ellos).
+CAPTURAR: la probabilidad depende de la vida por tramos de la barra
+(verde: muy dificil; amarilla: bastante mas facil; roja: lo mas facil),
+de la fuerza del eco (los evolucionados y sobre todo los
+pseudolegendarios cuestan mas), de su nivel frente al de tu eco en
+combate (1 nivel por encima apenas se nota; 10 se nota mucho), del
+estado alterado (+50%), de la esfera y de la dificultad (Facil +20%,
+Dificil -10%). El profesor da 15 Esferas Eco al empezar (las partidas
+que aun van por el principio reciben las 10 que faltan).
+ARTE DE TODOS LOS NPC: los 155 personajes de la ampliacion tienen
+sprite propio, 4 vistas (frente, espalda y los dos lados), caminata de
+4 fotogramas e ilustracion 2D en los dialogos y combates (variantes de
+tu reparto con otros colores). Los NPC que ya tenian variante tambien
+caminan ahora con fotogramas. En el prologo, Alma tiene su sprite y su
+retrato, y Mila y Nora te siguen de la mano con el suyo; los barqueros
+fantasma del rescate se ven palidos y translucidos.
+MOVIMIENTO DE LOS ECOS AL ATACAR: cada eco se mueve a su manera
+segun su cuerpo, su tipo y su especie. Al golpear: embestida (carga en
+linea recta con estela), salto (se agazapa y cae encima), picado (los
+voladores suben y se lanzan), rodar (los redondos giran), teletransporte
+(Sombra y Psiquico se desvanecen y aparecen junto al rival), pisoton
+(los pesados aplastan) o serpenteo (avanzan ondulando). A distancia se
+yerguen cargando energia con el brillo de su tipo, sueltan el ataque
+con un retroceso y se recolocan. Al mejorar dan un brinco con giro, y
+al recibir un golpe se echan hacia atras. Los ecos con animacion propia
+la reproducen al atacar. El combate dura lo mismo que antes.
+ANIMACIONES DE ATAQUE: los 265 ataques tienen animacion propia, sin
+alargar el combate (se dibujan durante los mismos tiempos de antes).
+Cada uno segun su forma (rayo, proyectil, golpe, zarpazo, mordisco,
+lluvia, ola, remolino, pilar, aura, maldicion o curacion), su tipo
+(llamas, gotas, hojas, chispas, esquirlas, rocas, arena, rafagas,
+plumas, anillos, humo, destellos, enjambre, engranajes, escamas,
+estrellas) y su potencia: cuanto mas fuerte, mas particulas, ondas de
+choque, destellos y temblor. Los ataques unicos oscurecen el fondo,
+muestran un sello girando, un rotulo con su nombre y una nova final;
+Senda Dorada traza un camino de oro y Mil Caminos, decenas de caminos.
+EVOLUCION: animacion nueva. La energia de su tipo entra en espiral, el
+eco se vuelve una silueta de luz que cambia entre su forma vieja y la
+nueva cada vez mas deprisa (con haces de luz girando y anillos), estalla
+en un destello blanco y aparece la forma nueva entre destellos.
+COMBATES OBLIGADOS: 9 guardianes vigilan pasos que no se pueden esquivar
+(Ruta Musgo, Bosque Susurro, Ruta Salitre, Dunas de Azahar, Caldera
+Roja, Paso de la Escarcha, Ladera Helada, el puente de la Ruta del
+Deshielo y el Soto Umbrio). Al cruzar su linea se acercan y hay que
+luchar; si pierdes, siguen esperando.
+LEGENDARIOS: en la ultima campana (7 medallas), tras vencer al lider
+del otro bando en el umbral, tu legendario te mira y se va a su tierra
+a esperarte. Tras el ultimo gimnasio (Sibila te avisa) y antes de la
+Liga, ve a buscarlo (Aurevia en la cornisa del Santuario del Alba,
+Umbroscen en el claro del Soto Umbrio): ofrecele la mano (se une a ti)
+o pidele un combate y capturalo (Nv 66; si te faltan, tienes 3
+Ultraesferas de Ivo; si lo debilitas, se levanta y puedes repetir).
+Despues de la Liga, el legendario del OTRO bando aparece en su tierra y
+tambien se puede capturar (Nv 70).
+GUIA: muestra los pasos que ya has hecho y el actual; los siguientes
+salen como ??? hasta que llegas a ellos. En MISIONES, las secundarias
+que aun no has empezado dicen donde empezar, pero no se explican (???).
+DIFICULTAD (OPCIONES, se guarda en cada partida):
+  Facil ..... rivales 4 niveles por debajo y +50% de experiencia.
+  Normal .... la curva de la aventura (por defecto).
+  Dificil ... rivales 3 niveles por encima, mas listos, y el eco
+              mas fuerte de cada entrenador lleva una Baya Aguante.
+PARTIDAS DE ANTES DE LA AMPLIACION: al cargarlas, si tu equipo esta
+muy por debajo del nivel recomendado, el juego te ofrece (una sola
+vez) subirlo a ese nivel. Puedes decir que no.
+EXPERIENCIA: un eco por debajo del nivel de su rival gana mas
+experiencia (y uno por encima, menos), asi no hace falta entrenar
+horas. El nivel maximo sube a 100. La FRUTA ECO sube un nivel.
+OBJETOS EQUIPADOS (EQUIPO > Objeto equipado): Pociones, Remedio o
+Tonico se usan solos en combate; Cinta Fuerza, Gafas Foco, Coraza de
+Roble, Velo de Seda y Pluma Veloz suben una estadistica al salir;
+los colgantes (Alba, Umbra), el Carbon, la Escama y la Semilla dan
++20% a su tipo; la Baya Aguante salva de un golpe fatal.
+COMBATE: boton DATOS para ver las estadisticas de tus ecos (con los
+cambios del combate), sus ataques con todo lo que hacen, su habilidad
+y el objeto que llevan; del rival, lo que ya le has visto.
+MINIMAPA arriba a la derecha (se mueve contigo). Los entrenadores
+que aun no te han retado miran hacia donde vigilan y marcan su linea
+de vision con flechas rojas en el suelo.
+Los gimnasios son edificios propios (templos con columnas, el color y el
+emblema de su tipo), distintos de las casas. Cada uno tiene 2 aprendices, un guia que te dice que tipos le
+van bien y un premio de objetos al ganar la medalla.
+GUIA: en el menu de pausa, la ruta completa para pasarse el juego,
+con lo que ya has hecho marcado y el siguiente paso resaltado.
+OBJETOS: 27 objetos nuevos repartidos por los mapas.
+MUSICA: una por zona (puerto, interiores, Cuenca, Risco, rescate,
+Liga, cruce, gimnasios...) y una por combate (salvajes, entrenadores,
+lideres de gimnasio, Ivo, maestros de la Liga). El combate ante los
+legendarios y los momentos epicos (el despertar, la segunda campana,
+cuando el legendario te elige) tienen su propia musica epica.
+CADA PUEBLO Y CIUDAD TIENE SU PROPIA MUSICA (13): Pueblo Brote,
+Robledal, Puerto Ceniza, Cala Brisa, Piedrahonda (antigua y serena),
+Refugio Cumbre (calor de chimenea), Villa Escarcha, Concordia,
+Ciudad Corona y, dentro de Las Cuatro Tierras, Aldea Albor (celestial,
+con campanitas), Aldea Velo (vals misterioso), Aldea Cauce (aire de
+desierto) y Forja Brasa (con yunque): al entrar en una aldea cambia
+la musica y sale su nombre. Las tiendas tienen su tema y al salir
+vuelve la musica de la ciudad.
+LIGA: los tres primeros altos mandos combaten con un tema epico a toda
+velocidad; el cuarto, el lider de tu bando, con uno propio (heroico y
+luminoso en Luz, oscuro y solemne en Sombra). La sala del campeon
+suena solemne, con timbales, y el combate contra el CAMPEON es una
+marcha imperial: metales, timbales y redobles de caja (bajo de marcha
+nuevo, timbal, redoble, campanita y yunque en js/audio.js).
+
+NOVEDADES (mundo nuevo, NPC, ataques por nivel)
+-----------------------------------------------
+* TODO EL MUNDO EXTERIOR se ve como Las Cuatro Tierras: suelo
+  dibujado pixel a pixel con los colores de cada zona, caminos de
+  piedra, agua animada, rocas en bloques, luz y particulas. Los
+  arboles, la hierba alta y las casas son tus sprites con los colores
+  de cada zona. Las casas se han ajustado al tamano del sprite (las
+  puertas siguen en el mismo sitio). Los arboles que tapan al jugador
+  se vuelven transparentes. Los objetos especiales (faro, barcas,
+  vallas, puentes...) mantienen su dibujo de siempre.
+* NPC: los 39 personajes que no tenian sprite ya tienen sprite de
+  mapa e ilustracion (variantes de tu reparto con otros colores).
+* ATAQUES: 240 en total, 15 de cada tipo (140 nuevos).
+* ATAQUES POR NIVEL: cada eco tiene su lista (js/aprendizaje.js).
+  Al subir de nivel aprende los suyos; si ya lleva 4, se avisa y
+  se equipa en la FORJA, que solo ofrece los ataques ya aprendidos.
+  Los ecos salvajes y de entrenadores llevan los ultimos aprendidos.
+* EVOLUCIONES: 11 lineas tenian dos etapas con las mismas
+  estadisticas. Ahora todas suben al evolucionar: Carricran,
+  Gotulina, Chispon, Cencerron, Telumbron, Vitraluz, Lumbrelo y
+  Potron tenian solo la etapa 1 y la final (la intermedia esta a
+  medio camino); Anforisco y Gecuarzo tenian la 1 y la 2 (la final
+  es un 31% mas que la 2, unos 500); Nivo tenia la misma en las tres
+  (549 queda como final).
+* INICIALES: Ascuana, Nacaro y Brotajo son de un solo tipo en sus
+  dos primeras formas; el segundo tipo (Tierra, Dragon, Tierra)
+  llega con la forma final (Nv 36), y sus ataques de ese tipo desde
+  el Nv 38. Al evolucionar a la forma final aprenden su ataque
+  propio: Placa Ignea (Piroplaca), Marea Ancestral (Marearca) y
+  Raiz Madre (Pomarraiz).
+* PSEUDOLEGENDARIOS DE BANDO: Velisco aprende Mirada Basilisco y
+  Lumbrelo, Prisma Boreal (Nv 44). Solo los aprende su especie.
+* LEGENDARIOS: cada uno tiene su ataque propio, de 140 de potencia
+  (Nv 48, ya lo llevan al capturarlos): Senda Dorada para Aurevia
+  (especial, Luz, nunca falla, baja un poco su at. esp.) y Mil
+  Caminos para Umbroscen (fisico, Sombra, nunca falla, baja un
+  poco su defensa).
+* ATAQUES PROPIOS: 18 ecos mas tienen el suyo, que aprenden al
+  llegar a su forma final (unos 90 de potencia y una ventaja; en
+  dano rinden entre el 79% y el 104% del mejor ataque de 3 estrellas
+  de su tipo): Farolince, Loborron, Ignimaki, Fraguardo, Rayavela,
+  Dunamide, Dinanguila, Forjambu, Oraculusa, Tormentoclope,
+  Hidraberus, Fenix de Resaca, Orquimantis, Taladrarca, Ibergano,
+  Garudalto, Quimergnea y Doselapi. 265 ataques en total.
+* ECOS-Y-ATAQUES-EQUIA-editable.pdf: todos los ecos con sus ataques
+  por nivel, todos los ataques por tipo y los objetos por tipo, con
+  casillas para editarlo todo. Devuelvemelo editado y lo meto.
+
+MODOS DE JUEGO
+--------------
+* HISTORIA: elige tu eco inicial entre 3 (Ascuana de Fuego,
+  Nacaro de Agua y Brotajo de Planta) y ponle nombre (sus colores
+  ya no se cambian). Los poderes se cambian en la FORJA
+  del menu. Evoluciona al Nv 16 y al Nv 36.
+  Puedes llevar hasta 6 ecos en el equipo; el resto va a la
+  Reserva (en las fuentes de los pueblos o el laboratorio).
+  La historia sigue tu guion (MODO HISTORIA EQUIA.pdf y
+  EQUIA-Historia-con-captura-CORREGIDA.pdf): 8 capitulos, rutas
+  distintas para Luz y Sombra, y al final la Liga de Equia.
+
+* CUENTA Y PARTIDA (menu del titulo):
+  - Iniciar sesion con Google: la partida se guarda sola en la
+    nube cada pocos segundos y se recupera en cualquier movil o
+    PC; el rango, la torre y las apuestas van con la cuenta. Si
+    hay dos partidas distintas, el juego pregunta con cual seguir
+    (la otra queda como respaldo).
+  - DESCARGAR COPIA / CARGAR COPIA: la partida en un archivo,
+    para pasarla a otro dispositivo o guardarla aparte.
+  - Se puede instalar como app (PC, Android, iPhone) desde la web.
+* ANTES DE CADA COMBATE (torre y online) eliges que ecos llevas
+  (equipo y reserva), en que orden y que objeto lleva cada uno.
+
+* TORRE DEL ETER: un solo intento al dia. Tu equipo lucha a
+  nivel 50 y sube pisos sin curarse del todo (cada 5 pisos
+  hay un guardian y curacion total). Entre pisos puedes cambiar
+  objetos y orden. Cuanto mas subes, mas ecos, nivel y objetos
+  llevan los rivales (objetos desde el piso 8). Premios por hito:
+  piso 3, 5, 7, 10, 12, 15, 20, 25 y cada 5 desde el 30, mas
+  150 monedas por piso (+500 cada 5). Ranking diario.
+
+* ONLINE (60 s por turno, todos a nivel 50):
+  - CLASIFICATORIA: subes y bajas de rango (Bronce, Plata, Oro,
+    Platino, Diamante, Maestro, Leyenda; divisiones III-II-I).
+    Te empareja con el rival de rango mas parecido.
+  - CASUAL: no te juegas nada.
+  - APUESTAS: el ganador elige un eco de los que llevo el rival
+    y se lo queda; el perdedor lo pierde. Dos avisos antes de
+    combatir, los dos jugadores tienen que aceptar y el eco
+    inicial nunca se puede apostar.
+  - Si nadie busca en 20 s: duelo fantasma (la IA lleva el
+    equipo de otro jugador; en clasificatoria vale la mitad).
+  - Una victoria solo cuenta si los dos jugadores la confirman
+    (o el rival se rinde o se desconecta).
+
+JUGAR CON AMIGOS
+----------------
+- En la misma red WiFi: abre JUGAR.bat en tu PC. La ventana
+  del servidor muestra una direccion tipo
+  http://192.168.1.X:8080  -> tus amigos la escriben en su
+  navegador (PC o movil). Si Windows pregunta por el
+  firewall, pulsa "Permitir acceso".
+- Por Internet (como una web): mira PUBLICAR.txt.
+
+PROTAGONISTA
+------------
+Tras elegir bando eliges chico o chica. El traje cambia segun
+el bando (Luz: blanco y dorado; Sombra: negro y morado). En el mapa
+el personaje mira hacia donde camina (vistas sur, norte, este y
+oeste) y su ilustracion aparece al empezar cada combate.
+Archivos: sprites\protagonistas\<chico|chica>-<luz|sombra>\
+  sur.png norte.png este.png oeste.png (64x64, pies en 32,61)
+  ilustracion.png (retrato con transparencia)
+  caminar_<dir>_1..4.png (caminata, 150 ms por fotograma; mas
+  rapida al correr). Sacados de sprites\protagonistas\caminata.gif
+Las evoluciones de los iniciales son sorpresa: no se ven al
+elegirlos ni en la Ecopedia hasta que las consigues.
+
+NPC (sprites\npc\<nombre>\mapa.png + ilustracion.png)
+---------------------------------------------------
+Sacados de sprites\PIXELIA-Reparto-NPC.pdf. Al hablar con ellos
+sale su ilustracion; los del bando rival aparecen tambien al
+empezar el combate.
+  Modo Luz:    laboratorio de Iria (ayudantes Sol y Teo), tu
+               equipo Aurelio (lider), Elara, Daro, Ines; rivales
+               Vesna, Kael, Nera y Bruno.
+  Modo Sombra: laboratorio de Nadir (ayudantes Nil y Uma), tu
+               equipo Vesna (lider), Kael, Nera, Bruno; rivales
+               Aurelio, Elara, Daro e Ines.
+  LIDER RIVAL: el lider del bando contrario (Vesna si eres Luz,
+  Aurelio si eres Sombra) defiende el regulador del faro (cap. 5),
+  se convierte en el farero de la segunda campana (cap. 7) y es el
+  combate final ante el umbral del santuario.
+  CORA (broche de la Luz) y LENA (broche de la Sombra): las dos
+  hermanas del comedor. Sus sprites estan en sprites\npc\cora y
+  sprites\npc\lena (4 direcciones y caminata, de las carpetas Cora\
+  y Lena\). Su ilustracion sale de los retratos que anadiste en
+  esas carpetas.
+  IVO (tu companero y rival, de PIXELIA-Rival.pdf): lleva tu mismo
+  broche, asi que viste el traje de TU bando (sprites\npc\ivo_luz y
+  sprites\npc\ivo_sombra). Sustituye al antiguo rival Kai.
+  En el mapa mira hacia donde camina (4 direcciones, caminata de
+  4 pasos), al hablar sale su ilustracion y al empezar los combates
+  aparece su sprite de cuerpo entero (cuerpo.png).
+  Vecinos: Lola, Tomas, Nico, Leo (Pueblo Brote), Biel (Ruta),
+  Elmo (Bosque), Aixa, Mar, Reme, Vera (Puerto Ceniza).
+
+HISTORIA: LUZ Y SOMBRA (prologo + 8 capitulos)
+----------------------------------------------
+PROLOGO JUGABLE (unos 10 minutos, antes de crear tu partida): la
+ultima noche de la guerra, hace cien anos. Juegas con Alma:
+  - En su casa: Damian se va al vado a buscar a su hermano (puedes
+    prometerle que subiras al carro aunque el no llegue), coges la
+    llave de casa y la bolsa, y das la mano a Mila y Nora.
+  - Fuera: sobre el faro chocan la luz dorada (Aurevia) y la violeta
+    (Umbroscen); en el suelo brilla la senda de Aurevia y las
+    callejas que no ensena se ven apagadas. Un soldado, una vecina
+    de la Sombra y un anciano explican la guerra.
+  - Nora se suelta y corre por un camino violeta hacia el rio: un
+    Ecolin asustado por la senal te corta el paso (primer combate,
+    con Perla, la Gotulina de Alma) y la recuperas de la mano.
+  - En el control te dan la ficha del carro n.47; en el carro eliges
+    subir o esperar; los soldados cierran el paso y Damian no llega.
+  - Final: como acabo la guerra, y por que Mila guardo la ficha y
+    Nora la llave (las que cien anos despues tienen Cora y Lena).
+(Alma es la bisabuela de Cora y Lena y la abuela de Reme. Durante el
+prologo no se guarda la partida.)
+Despues eliges bando. Luz quiere despertar a Aurevia (lider Aurelio);
+Sombra quiere despertar a Umbroscen (lider Vesna). Tu companero y
+rival Ivo lleva tu mismo broche.
+  1 Introduccion ..... laboratorio, tu eco, Ivo y tu lider, que te
+                       cita para el homenaje dentro de unas semanas
+                       (tiempo para entrenar por la Ruta y el Bosque).
+  2 Los nombres de la piedra .. homenaje: los dos lideres leen los
+                       nombres, Reme y el lapiz, tu eco nota algo bajo
+                       el faro. Galerias del Dique (DECISION: a quien
+                       pones primero en el censo).
+  3 Una puerta con dos placas . la noche en la otra orilla: Cora y
+                       Lena; Cuenca Baja (familias o casa de cuidados).
+  4 La prueba del faro ........ Archivo comun y las 5 reglas
+                       (DECISION: apoyar u oponerte al despertar).
+  5 La orden que firmas ....... el regulador (DECISION: luchar o
+                       convencer al lider rival con el argumento justo)
+                       y «Hazlo» / «Espera».
+  6 El minuto que salio bien .. el error; tu eco se pierde.
+  7 Lo que cuesta volver ...... RESCATE JUGABLE:
+       Luz: la senda solo ensena la avenida; las calles estan en la
+       niebla (con muros escondidos). Coge a los vecinos de la mano
+       (te siguen en fila), busca al nino de la verja y sal por la
+       calle lateral. Sombra: sigue la cuerda de Cora; los barqueros
+       que aparecen en otros vados son fantasmas. En los dos: busca
+       a tu eco y recuperalo por el tacto.
+       Luego: segunda campana, seis dias (desescombra el puerto con
+       tus ecos, entrena en el Risco Alto) y el combate final ante
+       el umbral. «Ofrecer tu mano»: tu legendario elige unirse.
+  8 Despues del agua .......... audiencia (tu declaracion depende de
+                       tus decisiones), la placa y EL ACTA DEL PUERTO
+                       con todo lo que hiciste.
+Despues: LIGA DE EQUIA (js/liga.js), como en los juegos clasicos:
+- CAMINO DEL LAUREL: sale de Ciudad Concordia hacia el oeste. Voltan
+  (antiguo alto mando) y dos guardias solo dejan pasar con las 8
+  medallas. Canon de piedra antigua con estatuas de antiguos
+  campeones, la Gruta del Laurel (sin luz) y 8 entrenadores veteranos
+  (Nv 61-65). Ecos salvajes Nv 58-64.
+- CIUDAD CORONA: en la meseta del centro de Equia. El Palacio de la
+  Liga (columnata, cupula dorada, torres con las banderas de los dos
+  bandos), la plaza del primer campeon, centro de reposo, tienda,
+  museo de los campeones y vecinos que hablan del campeon nuevo...
+  del que nadie sabe el nombre. Se puede volar alli.
+- EL PALACIO: vestibulo (presentadora que cura, tienda, muro de los
+  campeones) y, tras la puerta, CUATRO ALTOS MANDOS UNO DETRAS DE OTRO,
+  sin salir: Hiedra (Planta, el Invernadero), Marea (Agua, el
+  Acuario), Ignar (Fuego, la Fragua) y el lider de TU bando (Aurelio,
+  Luz, la Catedral del Alba / Vesna, Sombra, el Santuario del
+  Eclipse), que dejo el mando tras la audiencia. Cada sala esta
+  decorada segun su tipo (suelo, alfombra, emblema, vidrieras o
+  acuarios, lava, lianas, lunas, antorchas y particulas). Si pierdes,
+  vuelves al vestibulo y empiezas desde Hiedra.
+- EL CAMPEON es Ivo, pero nadie lo dice en toda la historia: la sala
+  esta en penumbra y te espera de espaldas. Despues, la SALA DE LA FAMA
+  registra tu equipo. Con el titulo, los cinco aceptan revancha con
+  +8 niveles, y el legendario del otro bando aparece en su tierra.
+- El viejo estadio de Puerto Ceniza queda cerrado (era de exhibiciones).
+- Ciudad Corona y el Camino del Laurel usan el mismo render que el resto
+  del mundo exterior (casas, arboles, hierba alta, rocas). Sus 22
+  personajes nuevos tienen sprite propio con 4 vistas, caminata e
+  ilustracion: variantes del reparto, como los de la ampliacion
+  (js/npc_arte3.js, generado con npc_liga.py).
+FONDOS POR TIPO (js/fondos_tipo.js): detras de cada eco del menu
+Equipo, la Reserva y los Datos hay una escena de su tipo (llamas,
+olas, hojas, rayos, escamas, copos, sol, luna...); con dos tipos, el
+segundo entra en diagonal.
+En el menu (X / Esc) la opcion OBJETIVO te dice que hacer.
+EL OTRO BANDO: cada recluta tiene su propio motivo, y desde el
+capitulo 4 hay gente del otro bando ayudando en la evacuacion.
+TAREAS CON ECOS: montones de escombros (Galerias, Cuenca Baja y el
+puerto tras la crecida). Tu eco mas fuerte los aparta a su manera
+segun su tipo, hay recompensa y cuenta para el acta.
+
+MAPAS: Pueblo Brote > Ruta Musgo > Bosque Susurro > Puerto Ceniza.
+Puerto Ceniza: tu orilla al sur (almacenes, archivo, plaza, Liga,
+cabo del faro), la otra orilla al norte (comedor, Cuenca Baja, Risco
+Alto). Barcas desde el capitulo 4. El puerto CAMBIA: inundado tras
+la crecida y con andamios en la reconstruccion. El faro es una torre
+alta en el cabo, con su patio; por dentro es de piedra clara. Las
+Galerias del Dique son de piedra gris con canales de agua.
+Musica nueva: el faro, las escenas tristes y el prologo.
+
+BESTIARIO (91 especies, todas de tus PDF)
+----------------------------------------
+ESTADISTICAS BASE OFICIALES: las de PIXELIA-161-estadisticas-
+minimo-485.pdf, una tabla por cada forma (etapa 1, 2 y 3). El
+juego las usa TAL CUAL: no hay multiplicadores por etapa ni se
+pueden cambiar dentro del juego. Las lineas de 2 formas usan su
+forma final como etapa 3 y los legendarios siempre su unica forma.
+20 lineas nuevas (PIXELIA-Aventura-122-bestias.pdf), ya con sprites:
+  Ruta: Vilanejo, Grillon, Alborico
+  Bosque: Ninforqui, Rayuelo, Hormatiz, Ecolin
+  Galerias del Dique: Gravin, Chispico, Pedreguin, Tiznince
+  Cuenca Baja: Ajoloto, Pozuga, Tinterete, Fosfin, Perlafoca
+  Risco Alto: Cabrihielo, Anillur, Brumhoc, Vitrolin
+15 lineas mas (sprites/EQUIA-Bestiario-Lemur.pdf), con sus 3 etapas
+y sus 3 fotogramas (Normal, Preparacion, Accion):
+  Ruta: Briseta, Lanubin, Picantejo, Candili
+  Bosque: Hilvan, Bambulin, Silbico, Lembris, Tiznin
+  Galerias del Dique: Chisquir, Granujo, Datilo
+  Cuenca Baja: Voltin, Nivilla
+  Risco Alto: Vitralin, Lanubin, Briseta, Nivilla
+  Ese PDF no trae estadisticas: las he hecho yo segun cada dibujo,
+  con el mismo reparto por etapa que tus oficiales y totales
+  distintos (forma final de 486 a 555; las de doble tipo y las que
+  evolucionan tarde son las mas fuertes al final). Estan todas en
+  ESTADISTICAS-15-lineas-nuevas-editable.pdf (en esta carpeta) por
+  si algun dia quieres cambiar alguna.
+  Niveles de evolucion: Candili 17/36 · Vitralin 19/38
+  Hilvan 18/37 · Tiznin 20/39 · Lembris 18/36 · Chisquir 19/38
+  Picantejo 17/35 · Briseta 16/35 · Silbico 18/37 · Lanubin 20/40
+  Granujo 19/38 · Datilo 21/41 · Voltin 20/40 · Bambulin 18/38
+  Nivilla 22/42
+20 familias mas (sprites/EQUIA-20-familias-estadisticas.pdf) con TUS
+estadisticas, niveles de evolucion y habilidad (cada familia la
+suya, funcionando de verdad en combate). Donde salen:
+  Ruta Musgo: Musgapo (kakapo)
+  Galerias del Dique: Hocidon, Olmilo, Ofidia
+  Cuenca Baja: Desmita, Limulo, Glaucin, Sifonin, Juncalin, Hipoleta
+  Risco Alto: Plumajez, Potrocho, Garuna
+  Las Cuatro Tierras - Luz: Listin, Garuna, Sifonin
+                     - Sombra: Bintin, Tronco, Juncalin
+                     - Arena: Narizca, Enigat
+                     - Fuego: Cuellon, Plumajez, Quimeron
+  Habilidades que he tenido que adaptar porque el juego no tiene
+  esa regla: Filtro de polvo (la "tormenta de arena" es combatir en
+  las Dunas del Cauce Seco), Hocico sonda (no hay Evasion: sus
+  ataques de Tierra nunca fallan) y Ala del alba (no hay Precision:
+  al entrar se libra de la paralisis).
+Pseudolegendarios (raros): Velisco y Lumbrelo en las Galerias del
+Dique (Velisco solo para la Luz, Lumbrelo solo para la Sombra);
+Potron y Nivo en el Risco Alto.
+NIVELES DE EVOLUCION (los de tus PDF; si el PDF no lo indica:
+iniciales 16/36, normales 18/36, pseudos 32/55):
+  Ojisa 19/39 · Canofidio 23/44 · Guijutrin 16/34 · Brujulo 18/36
+  Bellotin 16/34 · Salpico 18/36 · Copalpin 20/38 · Tintajo 17/35
+  Barrotin 19/37 · Gotelin 18/36 · Velisco/Lumbrelo 32/55
+  Lineas de 2 formas: Miguelo 24 · Ranubin 28 · Gaviete 30
+  (evolucionan directamente a su forma final). Nivel maximo: 70.
+NIVELES DE LA HISTORIA: Ruta 2-7 · Robledal 7-12 · Bosque 5-15 ·
+Gimnasios 1-4 (12-37) · Galerias 32-38 (Ivo 34-37) · Cuenca Baja
+33-39 · Faro 38-40 y lider rival 39-44 · Gimnasios 5-7 (40-58) ·
+Risco Alto 46-54 (Ivo 51-54) · ultima campana 58-64 · tu legendario
+llega a nivel 60 · Gimnasio 8 (62-65) · Camino del Laurel (58-65) · Liga 66-74 y campeon 74-78.
+  Torre del Eter: rivales con 4 ecos (pisos 1-4), 5 (5-9), 6 (10+).
+  La dificultad de la torre sube con el NIVEL de los rivales
+  (nivel 46-56), nunca tocando sus estadisticas.
+Cada bestia tiene los tipos de tus PDF (uno o dos). Algunas ganan
+su segundo tipo al evolucionar y el juego te avisa.
+
+SPRITES PROPIOS (carpeta sprites\)
+----------------------------------
+Los iniciales y los legendarios salen de tus PDF de bestiario.
+Estan en sprites\ como inicial1_<etapa>_<fotograma>.png, etc.,
+y sprites\sprites.json dice que fotogramas forman cada
+animacion de entrada y cuantos milisegundos dura cada uno.
+(Celdas de 192x192, pies en el punto 96,176.)
+
+Tambien vale poner imagenes sueltas con estos nombres:
+  inicial1.png  inicial2.png  inicial3.png   (iniciales)
+  legendario_luz.png   legendario_sombra.png  (legendarios)
+Para las evoluciones: inicial1_2.png (etapa 2) e inicial1_3.png
+(etapa 3). Si falta alguna etapa se usa la anterior.
+El juego recorta los bordes y ajusta el tamano solo.
+Los iniciales con imagen tambien se pueden recolorear: el juego
+detecta solo las zonas de color (la mas grande = primario, la
+segunda = secundario, el resto = detalles). El contorno oscuro
+no se toca.
+
+EQUILIBRIO
+----------
+- Los 3 iniciales suman lo mismo en cada etapa: 290 (1a forma),
+  420 (2a forma) y 575 (forma final), cada uno con su reparto.
+  Ya estan cambiados asi en PIXELIA-161-estadisticas-minimo-485.pdf.
+- Los poderes cuestan puntos de forja: 6 puntos en etapa 1,
+  9 en etapa 2 y 11 en etapa 3. Los de 3 estrellas solo se
+  desbloquean al evolucionar.
+- ESTADISTICAS: cada eco tiene 6: PS, Ataque, Defensa, Ataque
+  Especial, Defensa Especial y Velocidad.
+- CATEGORIAS de los ataques:
+    Fisico   -> usa tu ATAQUE contra la DEFENSA rival
+    Especial -> usa tu AT. ESP. contra la DEF. ESP. rival
+    Estado   -> no hace dano (sube/baja stats, cura, estados)
+  Las quemaduras bajan un 25% el dano de los ataques fisicos.
+- Ya no hay energia: cada poder tiene sus PP (usos). Se calculan
+  solos segun lo bueno que es el poder:
+    Ataques: potencia x precision, mas lo que sumen sus efectos
+    (prioridad, critico, absorber, estados, bajar stats...);
+    el retroceso resta. Cuanto mejor, menos PP:
+      muy flojo 25 · flojo 20 · medio 15 · fuerte 10 · enorme 5
+    Estado: cuanto mas fuerte el efecto, menos PP:
+      +-1 stat 20 · +-2 stats 15 · curar/dormir/3 stats 10 ·
+      curar y sanar estado 5
+  Los PP gastados se guardan entre combates y se recuperan al
+  curarte (fuente, laboratorio) o con un Tonico (+10 PP a cada
+  poder, tambien fuera de combate). En la Torre y el modo online
+  empiezan llenos. Cada eco lleva como MAXIMO 4 ataques. Si se
+  queda sin PP en los 4, ataca solo con GOLPE (40 de potencia).
+- ATAQUES-EQUIA-editable.pdf: lista de todos los ataques con
+  casillas para editarlos (abrelo con Edge, Chrome o Acrobat).
+  El rasgo Energico da un 50% mas de PP.
+- TABLA DE TIPOS OFICIAL (15 tipos, de TABLA TIPOS OFICIAL.pdf).
+  Fila = tipo del ataque. Columnas en este orden:
+  Ar Fu Ag Ra Pl Dr Ti Bi Ps Hi Vo Lu So Vi Ac
+  (Arena, Fuego, Agua, Rayo, Planta, Dragon, Tierra, Bicho,
+   Psiquico, Hielo, Volador, Luz, Sombra, Viento, Acero)
+  2 = doble de dano   . = neutro   h = mitad de dano
+              Ar Fu Ag Ra Pl Dr Ti Bi Ps Hi Vo Lu So Vi Ac
+    Arena     .  2  h  2  h  .  .  .  .  .  h  .  .  h  .
+    Fuego     .  h  h  .  2  h  .  2  .  2  .  .  .  h  2
+    Agua      2  2  h  .  h  h  2  .  .  .  .  .  .  .  .
+    Rayo      h  .  2  h  .  .  h  .  .  .  2  .  .  2  .
+    Planta    2  h  2  .  h  .  2  h  .  .  h  .  .  .  .
+    Dragon    .  .  .  .  .  2  .  .  .  .  .  .  .  .  h
+    Tierra    .  2  .  2  h  .  .  h  .  .  h  .  .  h  2
+    Bicho     .  h  .  .  2  .  .  .  2  .  h  .  2  .  h
+    Psiquico  .  .  .  .  .  .  .  .  h  .  .  .  h  .  .
+    Hielo     2  h  h  .  2  2  2  .  .  h  2  .  .  2  h
+    Volador   .  .  .  h  2  .  .  2  .  .  .  .  .  .  .
+    Luz       .  .  .  .  h  .  .  .  .  2  .  h  2  .  h
+    Sombra    .  .  .  .  .  .  .  h  2  .  .  2  h  .  .
+    Viento    2  2  .  h  .  .  .  .  .  .  .  .  .  h  h
+    Acero     .  h  h  h  .  .  .  .  .  2  .  2  .  .  h
+  Si el defensor tiene dos tipos, se multiplican: puede quedar
+  en x4 (super eficaz) o x0,25 (apenas le hace nada).
+  Los poderes del tipo del eco (de cualquiera de sus dos tipos)
+  pegan +25%. Los poderes NORMAL siempre hacen dano neutro.
+  Inmunidades a estados: Fuego no se quema; Rayo y Tierra no se
+  paralizan; Sombra y Acero no se envenenan; Psiquico y Luz no
+  se duermen.
+ARCHIVOS
+--------
+  index.html  ........ pagina del juego
+  js\  ............... codigo (motor, combate, mapas, musica...)
+  server.py  ......... servidor (archivos + modo online)
+  data\equia.db ...... cuentas, rangos y torre online (se crea solo;
+                      importa data\online.json la primera vez)
+  js\config.js ....... direccion del servidor al publicar (PUBLICAR.txt)
+  La partida se guarda en el navegador (automaticamente y
+  con GUARDAR en el menu).

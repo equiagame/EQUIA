@@ -1,0 +1,5721 @@
+{
+ "inicial1": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "inicial1_1_1.png",
+     "inicial1_1_2.png",
+     "inicial1_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.778
+   },
+   {
+    "frames": [
+     "inicial1_2_1.png",
+     "inicial1_2_2.png",
+     "inicial1_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.992
+   },
+   {
+    "frames": [
+     "inicial1_3_1.png",
+     "inicial1_3_2.png",
+     "inicial1_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.911
+   }
+  ]
+ },
+ "inicial2": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "inicial2_1_1.png",
+     "inicial2_1_2.png",
+     "inicial2_1_3.png",
+     "inicial2_1_4.png"
+    ],
+    "ms": [
+     130,
+     170,
+     100,
+     230
+    ],
+    "scale": 1.308
+   },
+   {
+    "frames": [
+     "inicial2_2_1.png",
+     "inicial2_2_2.png",
+     "inicial2_2_3.png",
+     "inicial2_2_4.png"
+    ],
+    "ms": [
+     140,
+     85,
+     125,
+     210
+    ]
+   },
+   {
+    "frames": [
+     "inicial2_3_1.png",
+     "inicial2_3_2.png",
+     "inicial2_3_3.png",
+     "inicial2_3_4.png"
+    ],
+    "ms": [
+     210,
+     240,
+     140,
+     280
+    ],
+    "scale": 0.986
+   }
+  ]
+ },
+ "inicial3": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "inicial3_1_1.png",
+     "inicial3_1_2.png",
+     "inicial3_1_3.png"
+    ],
+    "ms": [
+     150,
+     140,
+     260
+    ],
+    "scale": 0.813
+   },
+   {
+    "frames": [
+     "inicial3_2_1.png",
+     "inicial3_2_2.png",
+     "inicial3_2_3.png"
+    ],
+    "ms": [
+     150,
+     140,
+     260
+    ],
+    "scale": 1.034
+   },
+   {
+    "frames": [
+     "inicial3_3_1.png",
+     "inicial3_3_2.png",
+     "inicial3_3_3.png"
+    ],
+    "ms": [
+     150,
+     140,
+     260
+    ]
+   }
+  ]
+ },
+ "legendario_luz": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "legendario_luz_1_1.png",
+     "legendario_luz_1_2.png",
+     "legendario_luz_1_3.png"
+    ],
+    "ms": [
+     190,
+     250,
+     320
+    ],
+    "scale": 1.088
+   }
+  ]
+ },
+ "legendario_sombra": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "legendario_sombra_1_1.png",
+     "legendario_sombra_1_2.png",
+     "legendario_sombra_1_3.png"
+    ],
+    "ms": [
+     190,
+     250,
+     320
+    ]
+   }
+  ]
+ },
+ "guijo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "guijo_1_1.png",
+     "guijo_1_2.png",
+     "guijo_1_3.png"
+    ],
+    "ms": [
+     180,
+     190,
+     270
+    ],
+    "scale": 0.848
+   },
+   {
+    "frames": [
+     "guijo_2_1.png",
+     "guijo_2_2.png",
+     "guijo_2_3.png"
+    ],
+    "ms": [
+     180,
+     190,
+     270
+    ],
+    "scale": 0.878
+   },
+   {
+    "frames": [
+     "guijo_3_1.png",
+     "guijo_3_2.png",
+     "guijo_3_3.png"
+    ],
+    "ms": [
+     180,
+     190,
+     270
+    ],
+    "scale": 0.934
+   }
+  ]
+ },
+ "gotin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "gotin_1_1.png",
+     "gotin_1_2.png",
+     "gotin_1_3.png"
+    ],
+    "ms": [
+     170,
+     230,
+     280
+    ]
+   },
+   {
+    "frames": [
+     "gotin_2_1.png",
+     "gotin_2_2.png",
+     "gotin_2_3.png"
+    ],
+    "ms": [
+     170,
+     230,
+     280
+    ]
+   },
+   {
+    "frames": [
+     "gotin_3_1.png",
+     "gotin_3_2.png",
+     "gotin_3_3.png"
+    ],
+    "ms": [
+     170,
+     230,
+     280
+    ],
+    "scale": 1.052
+   }
+  ]
+ },
+ "chispo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "chispo_1_1.png",
+     "chispo_1_2.png",
+     "chispo_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     250
+    ]
+   },
+   {
+    "frames": [
+     "chispo_2_1.png",
+     "chispo_2_2.png",
+     "chispo_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     250
+    ],
+    "scale": 0.844
+   },
+   {
+    "frames": [
+     "chispo_3_1.png",
+     "chispo_3_2.png",
+     "chispo_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     250
+    ],
+    "scale": 1.018
+   }
+  ]
+ },
+ "cuarzin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "cuarzin_1_1.png",
+     "cuarzin_1_2.png",
+     "cuarzin_1_3.png"
+    ],
+    "ms": [
+     160,
+     190,
+     250
+    ],
+    "scale": 0.979
+   },
+   {
+    "frames": [
+     "cuarzin_2_1.png",
+     "cuarzin_2_2.png",
+     "cuarzin_2_3.png"
+    ],
+    "ms": [
+     160,
+     190,
+     250
+    ]
+   },
+   {
+    "frames": [
+     "cuarzin_3_1.png",
+     "cuarzin_3_2.png",
+     "cuarzin_3_3.png"
+    ],
+    "ms": [
+     160,
+     190,
+     250
+    ]
+   }
+  ]
+ },
+ "brotin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "brotin_1_1.png",
+     "brotin_1_2.png",
+     "brotin_1_3.png"
+    ],
+    "ms": [
+     120,
+     170,
+     250
+    ],
+    "scale": 0.826
+   },
+   {
+    "frames": [
+     "brotin_2_1.png",
+     "brotin_2_2.png",
+     "brotin_2_3.png"
+    ],
+    "ms": [
+     120,
+     170,
+     250
+    ],
+    "scale": 1.047
+   },
+   {
+    "frames": [
+     "brotin_3_1.png",
+     "brotin_3_2.png",
+     "brotin_3_3.png"
+    ],
+    "ms": [
+     120,
+     170,
+     250
+    ],
+    "scale": 1.205
+   }
+  ]
+ },
+ "zumbi": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "zumbi_1_1.png",
+     "zumbi_1_2.png",
+     "zumbi_1_3.png"
+    ],
+    "ms": [
+     110,
+     150,
+     230
+    ],
+    "scale": 1.064
+   },
+   {
+    "frames": [
+     "zumbi_2_1.png",
+     "zumbi_2_2.png",
+     "zumbi_2_3.png"
+    ],
+    "ms": [
+     110,
+     150,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "zumbi_3_1.png",
+     "zumbi_3_2.png",
+     "zumbi_3_3.png"
+    ],
+    "ms": [
+     110,
+     150,
+     230
+    ]
+   }
+  ]
+ },
+ "lumbri": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "lumbri_1_1.png",
+     "lumbri_1_2.png",
+     "lumbri_1_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     250
+    ],
+    "scale": 1.006
+   },
+   {
+    "frames": [
+     "lumbri_2_1.png",
+     "lumbri_2_2.png",
+     "lumbri_2_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     250
+    ],
+    "scale": 1.053
+   },
+   {
+    "frames": [
+     "lumbri_3_1.png",
+     "lumbri_3_2.png",
+     "lumbri_3_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     250
+    ],
+    "scale": 1.047
+   }
+  ]
+ },
+ "dunario": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "dunario_1_1.png",
+     "dunario_1_2.png",
+     "dunario_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.805
+   },
+   {
+    "frames": [
+     "dunario_2_1.png",
+     "dunario_2_2.png",
+     "dunario_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.204
+   },
+   {
+    "frames": [
+     "dunario_3_1.png",
+     "dunario_3_2.png",
+     "dunario_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ]
+   }
+  ]
+ },
+ "sombrin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "sombrin_1_1.png",
+     "sombrin_1_2.png",
+     "sombrin_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.716
+   },
+   {
+    "frames": [
+     "sombrin_2_1.png",
+     "sombrin_2_2.png",
+     "sombrin_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.054
+   },
+   {
+    "frames": [
+     "sombrin_3_1.png",
+     "sombrin_3_2.png",
+     "sombrin_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.016
+   }
+  ]
+ },
+ "lumi": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "lumi_1_1.png",
+     "lumi_1_2.png",
+     "lumi_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.69
+   },
+   {
+    "frames": [
+     "lumi_2_1.png",
+     "lumi_2_2.png",
+     "lumi_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.117
+   },
+   {
+    "frames": [
+     "lumi_3_1.png",
+     "lumi_3_2.png",
+     "lumi_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ]
+   }
+  ]
+ },
+ "voltio": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "voltio_1_1.png",
+     "voltio_1_2.png",
+     "voltio_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.94
+   },
+   {
+    "frames": [
+     "voltio_2_1.png",
+     "voltio_2_2.png",
+     "voltio_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.115
+   },
+   {
+    "frames": [
+     "voltio_3_1.png",
+     "voltio_3_2.png",
+     "voltio_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ]
+   }
+  ]
+ },
+ "anforisco": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "anforisco_1_1.png",
+     "anforisco_1_2.png",
+     "anforisco_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.843
+   },
+   {
+    "frames": [
+     "anforisco_2_1.png",
+     "anforisco_2_2.png",
+     "anforisco_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "anforisco_3_1.png",
+     "anforisco_3_2.png",
+     "anforisco_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 0.975
+   }
+  ]
+ },
+ "brisin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "brisin_1_1.png",
+     "brisin_1_2.png",
+     "brisin_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     240
+    ],
+    "scale": 0.883
+   },
+   {
+    "frames": [
+     "brisin_2_1.png",
+     "brisin_2_2.png",
+     "brisin_2_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ],
+    "scale": 1.098
+   },
+   {
+    "frames": [
+     "brisin_3_1.png",
+     "brisin_3_2.png",
+     "brisin_3_3.png"
+    ],
+    "ms": [
+     130,
+     190,
+     260
+    ]
+   }
+  ]
+ },
+ "albor": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "albor_1_1.png",
+     "albor_1_2.png",
+     "albor_1_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     230
+    ],
+    "scale": 0.933
+   },
+   {
+    "frames": [
+     "albor_2_1.png",
+     "albor_2_2.png",
+     "albor_2_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     230
+    ],
+    "scale": 0.944
+   },
+   {
+    "frames": [
+     "albor_3_1.png",
+     "albor_3_2.png",
+     "albor_3_3.png"
+    ],
+    "ms": [
+     140,
+     190,
+     230
+    ]
+   }
+  ]
+ },
+ "nivo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "nivo_1_1.png",
+     "nivo_1_2.png",
+     "nivo_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "nivo_2_1.png",
+     "nivo_2_2.png",
+     "nivo_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     240
+    ],
+    "scale": 0.96
+   },
+   {
+    "frames": [
+     "nivo_3_1.png",
+     "nivo_3_2.png",
+     "nivo_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     240
+    ],
+    "scale": 1.03
+   }
+  ]
+ },
+ "murci": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "murci_1_1.png",
+     "murci_1_2.png",
+     "murci_1_3.png"
+    ],
+    "ms": [
+     170,
+     220,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "murci_2_1.png",
+     "murci_2_2.png",
+     "murci_2_3.png"
+    ],
+    "ms": [
+     170,
+     220,
+     260
+    ],
+    "scale": 0.854
+   },
+   {
+    "frames": [
+     "murci_3_1.png",
+     "murci_3_2.png",
+     "murci_3_3.png"
+    ],
+    "ms": [
+     170,
+     220,
+     260
+    ]
+   }
+  ]
+ },
+ "velisco": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "velisco_1_1.png",
+     "velisco_1_2.png",
+     "velisco_1_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ],
+    "scale": 1.08
+   },
+   {
+    "frames": [
+     "velisco_2_1.png",
+     "velisco_2_2.png",
+     "velisco_2_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ]
+   },
+   {
+    "frames": [
+     "velisco_3_1.png",
+     "velisco_3_2.png",
+     "velisco_3_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ],
+    "scale": 0.972
+   }
+  ]
+ },
+ "lumbrelo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "lumbrelo_1_1.png",
+     "lumbrelo_1_2.png",
+     "lumbrelo_1_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ]
+   },
+   {
+    "frames": [
+     "lumbrelo_2_1.png",
+     "lumbrelo_2_2.png",
+     "lumbrelo_2_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ],
+    "scale": 0.984
+   },
+   {
+    "frames": [
+     "lumbrelo_3_1.png",
+     "lumbrelo_3_2.png",
+     "lumbrelo_3_3.png"
+    ],
+    "ms": [
+     150,
+     220,
+     290
+    ],
+    "scale": 0.875
+   }
+  ]
+ },
+ "anguilin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "anguilin_1_1.png",
+     "anguilin_1_2.png",
+     "anguilin_1_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "anguilin_2_1.png",
+     "anguilin_2_2.png",
+     "anguilin_2_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "anguilin_3_1.png",
+     "anguilin_3_2.png",
+     "anguilin_3_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ]
+   }
+  ]
+ },
+ "miguelo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "miguelo_1_1.png",
+     "miguelo_1_2.png",
+     "miguelo_1_3.png"
+    ],
+    "ms": [
+     140,
+     160,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "miguelo_2_1.png",
+     "miguelo_2_2.png",
+     "miguelo_2_3.png"
+    ],
+    "ms": [
+     140,
+     160,
+     260
+    ]
+   }
+  ]
+ },
+ "musguin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "musguin_1_1.png",
+     "musguin_1_2.png",
+     "musguin_1_3.png"
+    ],
+    "ms": [
+     110,
+     140,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "musguin_2_1.png",
+     "musguin_2_2.png",
+     "musguin_2_3.png"
+    ],
+    "ms": [
+     110,
+     140,
+     240
+    ]
+   }
+  ]
+ },
+ "plumi": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "plumi_1_1.png",
+     "plumi_1_2.png",
+     "plumi_1_3.png"
+    ],
+    "ms": [
+     130,
+     180,
+     250
+    ],
+    "scale": 1.015
+   },
+   {
+    "frames": [
+     "plumi_2_1.png",
+     "plumi_2_2.png",
+     "plumi_2_3.png"
+    ],
+    "ms": [
+     130,
+     180,
+     250
+    ],
+    "scale": 1.052
+   }
+  ]
+ },
+ "ojisa": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ojisa_1_1.png",
+     "ojisa_1_2.png",
+     "ojisa_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.272
+   },
+   {
+    "frames": [
+     "ojisa_2_1.png",
+     "ojisa_2_2.png",
+     "ojisa_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.152
+   },
+   {
+    "frames": [
+     "ojisa_3_1.png",
+     "ojisa_3_2.png",
+     "ojisa_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "canofidio": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "canofidio_1_1.png",
+     "canofidio_1_2.png",
+     "canofidio_1_3.png"
+    ],
+    "ms": [
+     150,
+     200,
+     265
+    ],
+    "scale": 1.084
+   },
+   {
+    "frames": [
+     "canofidio_2_1.png",
+     "canofidio_2_2.png",
+     "canofidio_2_3.png"
+    ],
+    "ms": [
+     150,
+     200,
+     265
+    ],
+    "scale": 1.128
+   },
+   {
+    "frames": [
+     "canofidio_3_1.png",
+     "canofidio_3_2.png",
+     "canofidio_3_3.png"
+    ],
+    "ms": [
+     150,
+     200,
+     265
+    ],
+    "scale": 1.09
+   }
+  ]
+ },
+ "guijutrin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "guijutrin_1_1.png",
+     "guijutrin_1_2.png",
+     "guijutrin_1_3.png"
+    ],
+    "ms": [
+     120,
+     165,
+     225
+    ]
+   },
+   {
+    "frames": [
+     "guijutrin_2_1.png",
+     "guijutrin_2_2.png",
+     "guijutrin_2_3.png"
+    ],
+    "ms": [
+     120,
+     165,
+     225
+    ],
+    "scale": 1.056
+   },
+   {
+    "frames": [
+     "guijutrin_3_1.png",
+     "guijutrin_3_2.png",
+     "guijutrin_3_3.png"
+    ],
+    "ms": [
+     120,
+     165,
+     225
+    ]
+   }
+  ]
+ },
+ "brujulo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "brujulo_1_1.png",
+     "brujulo_1_2.png",
+     "brujulo_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     235
+    ],
+    "scale": 1.061
+   },
+   {
+    "frames": [
+     "brujulo_2_1.png",
+     "brujulo_2_2.png",
+     "brujulo_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     235
+    ],
+    "scale": 1.054
+   },
+   {
+    "frames": [
+     "brujulo_3_1.png",
+     "brujulo_3_2.png",
+     "brujulo_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     235
+    ],
+    "scale": 1.025
+   }
+  ]
+ },
+ "bellotin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "bellotin_1_1.png",
+     "bellotin_1_2.png",
+     "bellotin_1_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     220
+    ]
+   },
+   {
+    "frames": [
+     "bellotin_2_1.png",
+     "bellotin_2_2.png",
+     "bellotin_2_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     220
+    ],
+    "scale": 1.147
+   },
+   {
+    "frames": [
+     "bellotin_3_1.png",
+     "bellotin_3_2.png",
+     "bellotin_3_3.png"
+    ],
+    "ms": [
+     140,
+     180,
+     220
+    ]
+   }
+  ]
+ },
+ "salpico": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "salpico_1_1.png",
+     "salpico_1_2.png",
+     "salpico_1_3.png"
+    ],
+    "ms": [
+     150,
+     180,
+     260
+    ],
+    "scale": 1.006
+   },
+   {
+    "frames": [
+     "salpico_2_1.png",
+     "salpico_2_2.png",
+     "salpico_2_3.png"
+    ],
+    "ms": [
+     150,
+     180,
+     260
+    ],
+    "scale": 1.029
+   },
+   {
+    "frames": [
+     "salpico_3_1.png",
+     "salpico_3_2.png",
+     "salpico_3_3.png"
+    ],
+    "ms": [
+     150,
+     180,
+     260
+    ],
+    "scale": 1.048
+   }
+  ]
+ },
+ "copalpin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "copalpin_1_1.png",
+     "copalpin_1_2.png",
+     "copalpin_1_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ],
+    "scale": 1.028
+   },
+   {
+    "frames": [
+     "copalpin_2_1.png",
+     "copalpin_2_2.png",
+     "copalpin_2_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ]
+   },
+   {
+    "frames": [
+     "copalpin_3_1.png",
+     "copalpin_3_2.png",
+     "copalpin_3_3.png"
+    ],
+    "ms": [
+     140,
+     200,
+     260
+    ]
+   }
+  ]
+ },
+ "tintajo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "tintajo_1_1.png",
+     "tintajo_1_2.png",
+     "tintajo_1_3.png"
+    ],
+    "ms": [
+     170,
+     190,
+     250
+    ],
+    "scale": 1.026
+   },
+   {
+    "frames": [
+     "tintajo_2_1.png",
+     "tintajo_2_2.png",
+     "tintajo_2_3.png"
+    ],
+    "ms": [
+     170,
+     190,
+     250
+    ],
+    "scale": 1.189
+   },
+   {
+    "frames": [
+     "tintajo_3_1.png",
+     "tintajo_3_2.png",
+     "tintajo_3_3.png"
+    ],
+    "ms": [
+     170,
+     190,
+     250
+    ],
+    "scale": 1.064
+   }
+  ]
+ },
+ "barrotin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "barrotin_1_1.png",
+     "barrotin_1_2.png",
+     "barrotin_1_3.png"
+    ],
+    "ms": [
+     160,
+     180,
+     250
+    ],
+    "scale": 1.165
+   },
+   {
+    "frames": [
+     "barrotin_2_1.png",
+     "barrotin_2_2.png",
+     "barrotin_2_3.png"
+    ],
+    "ms": [
+     160,
+     180,
+     250
+    ],
+    "scale": 1.112
+   },
+   {
+    "frames": [
+     "barrotin_3_1.png",
+     "barrotin_3_2.png",
+     "barrotin_3_3.png"
+    ],
+    "ms": [
+     160,
+     180,
+     250
+    ],
+    "scale": 1.026
+   }
+  ]
+ },
+ "ecolin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ecolin_1_1.png",
+     "ecolin_1_2.png",
+     "ecolin_1_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 1.091
+   },
+   {
+    "frames": [
+     "ecolin_2_1.png",
+     "ecolin_2_2.png",
+     "ecolin_2_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 1.163
+   },
+   {
+    "frames": [
+     "ecolin_3_1.png",
+     "ecolin_3_2.png",
+     "ecolin_3_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 1.051
+   }
+  ]
+ },
+ "gravin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "gravin_1_1.png",
+     "gravin_1_2.png",
+     "gravin_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "gravin_2_1.png",
+     "gravin_2_2.png",
+     "gravin_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "gravin_3_1.png",
+     "gravin_3_2.png",
+     "gravin_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   }
+  ]
+ },
+ "ajoloto": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ajoloto_1_1.png",
+     "ajoloto_1_2.png",
+     "ajoloto_1_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 1.055
+   },
+   {
+    "frames": [
+     "ajoloto_2_1.png",
+     "ajoloto_2_2.png",
+     "ajoloto_2_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "ajoloto_3_1.png",
+     "ajoloto_3_2.png",
+     "ajoloto_3_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 0.989
+   }
+  ]
+ },
+ "ninforqui": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ninforqui_1_1.png",
+     "ninforqui_1_2.png",
+     "ninforqui_1_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 1.185
+   },
+   {
+    "frames": [
+     "ninforqui_2_1.png",
+     "ninforqui_2_2.png",
+     "ninforqui_2_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 1.088
+   },
+   {
+    "frames": [
+     "ninforqui_3_1.png",
+     "ninforqui_3_2.png",
+     "ninforqui_3_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   }
+  ]
+ },
+ "chispico": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "chispico_1_1.png",
+     "chispico_1_2.png",
+     "chispico_1_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 1.072
+   },
+   {
+    "frames": [
+     "chispico_2_1.png",
+     "chispico_2_2.png",
+     "chispico_2_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 0.974
+   },
+   {
+    "frames": [
+     "chispico_3_1.png",
+     "chispico_3_2.png",
+     "chispico_3_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 1.027
+   }
+  ]
+ },
+ "cabrihielo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "cabrihielo_1_1.png",
+     "cabrihielo_1_2.png",
+     "cabrihielo_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ],
+    "scale": 1.016
+   },
+   {
+    "frames": [
+     "cabrihielo_2_1.png",
+     "cabrihielo_2_2.png",
+     "cabrihielo_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "cabrihielo_3_1.png",
+     "cabrihielo_3_2.png",
+     "cabrihielo_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   }
+  ]
+ },
+ "vitrolin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "vitrolin_1_1.png",
+     "vitrolin_1_2.png",
+     "vitrolin_1_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 1.284
+   },
+   {
+    "frames": [
+     "vitrolin_2_1.png",
+     "vitrolin_2_2.png",
+     "vitrolin_2_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "vitrolin_3_1.png",
+     "vitrolin_3_2.png",
+     "vitrolin_3_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   }
+  ]
+ },
+ "rayuelo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "rayuelo_1_1.png",
+     "rayuelo_1_2.png",
+     "rayuelo_1_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 1.25
+   },
+   {
+    "frames": [
+     "rayuelo_2_1.png",
+     "rayuelo_2_2.png",
+     "rayuelo_2_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 1.025
+   },
+   {
+    "frames": [
+     "rayuelo_3_1.png",
+     "rayuelo_3_2.png",
+     "rayuelo_3_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   }
+  ]
+ },
+ "fosfin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "fosfin_1_1.png",
+     "fosfin_1_2.png",
+     "fosfin_1_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "fosfin_2_1.png",
+     "fosfin_2_2.png",
+     "fosfin_2_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "fosfin_3_1.png",
+     "fosfin_3_2.png",
+     "fosfin_3_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   }
+  ]
+ },
+ "pedreguin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "pedreguin_1_1.png",
+     "pedreguin_1_2.png",
+     "pedreguin_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "pedreguin_2_1.png",
+     "pedreguin_2_2.png",
+     "pedreguin_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ],
+    "scale": 0.989
+   },
+   {
+    "frames": [
+     "pedreguin_3_1.png",
+     "pedreguin_3_2.png",
+     "pedreguin_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   }
+  ]
+ },
+ "grillon": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "grillon_1_1.png",
+     "grillon_1_2.png",
+     "grillon_1_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 1.185
+   },
+   {
+    "frames": [
+     "grillon_2_1.png",
+     "grillon_2_2.png",
+     "grillon_2_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "grillon_3_1.png",
+     "grillon_3_2.png",
+     "grillon_3_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   }
+  ]
+ },
+ "brumhoc": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "brumhoc_1_1.png",
+     "brumhoc_1_2.png",
+     "brumhoc_1_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 1.11
+   },
+   {
+    "frames": [
+     "brumhoc_2_1.png",
+     "brumhoc_2_2.png",
+     "brumhoc_2_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "brumhoc_3_1.png",
+     "brumhoc_3_2.png",
+     "brumhoc_3_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 0.985
+   }
+  ]
+ },
+ "perlafoca": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "perlafoca_1_1.png",
+     "perlafoca_1_2.png",
+     "perlafoca_1_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "perlafoca_2_1.png",
+     "perlafoca_2_2.png",
+     "perlafoca_2_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "perlafoca_3_1.png",
+     "perlafoca_3_2.png",
+     "perlafoca_3_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 0.968
+   }
+  ]
+ },
+ "tinterete": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "tinterete_1_1.png",
+     "tinterete_1_2.png",
+     "tinterete_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "tinterete_2_1.png",
+     "tinterete_2_2.png",
+     "tinterete_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "tinterete_3_1.png",
+     "tinterete_3_2.png",
+     "tinterete_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   }
+  ]
+ },
+ "hormatiz": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "hormatiz_1_1.png",
+     "hormatiz_1_2.png",
+     "hormatiz_1_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "hormatiz_2_1.png",
+     "hormatiz_2_2.png",
+     "hormatiz_2_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 1.011
+   },
+   {
+    "frames": [
+     "hormatiz_3_1.png",
+     "hormatiz_3_2.png",
+     "hormatiz_3_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   }
+  ]
+ },
+ "anillur": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "anillur_1_1.png",
+     "anillur_1_2.png",
+     "anillur_1_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ],
+    "scale": 0.982
+   },
+   {
+    "frames": [
+     "anillur_2_1.png",
+     "anillur_2_2.png",
+     "anillur_2_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "anillur_3_1.png",
+     "anillur_3_2.png",
+     "anillur_3_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   }
+  ]
+ },
+ "vilanejo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "vilanejo_1_1.png",
+     "vilanejo_1_2.png",
+     "vilanejo_1_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "vilanejo_2_1.png",
+     "vilanejo_2_2.png",
+     "vilanejo_2_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ],
+    "scale": 0.971
+   },
+   {
+    "frames": [
+     "vilanejo_3_1.png",
+     "vilanejo_3_2.png",
+     "vilanejo_3_3.png"
+    ],
+    "ms": [
+     135,
+     180,
+     245
+    ]
+   }
+  ]
+ },
+ "pozuga": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "pozuga_1_1.png",
+     "pozuga_1_2.png",
+     "pozuga_1_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "pozuga_2_1.png",
+     "pozuga_2_2.png",
+     "pozuga_2_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "pozuga_3_1.png",
+     "pozuga_3_2.png",
+     "pozuga_3_3.png"
+    ],
+    "ms": [
+     135,
+     195,
+     245
+    ],
+    "scale": 0.937
+   }
+  ]
+ },
+ "alborico": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "alborico_1_1.png",
+     "alborico_1_2.png",
+     "alborico_1_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 0.961
+   },
+   {
+    "frames": [
+     "alborico_2_1.png",
+     "alborico_2_2.png",
+     "alborico_2_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "alborico_3_1.png",
+     "alborico_3_2.png",
+     "alborico_3_3.png"
+    ],
+    "ms": [
+     135,
+     210,
+     245
+    ],
+    "scale": 0.94
+   }
+  ]
+ },
+ "tiznince": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "tiznince_1_1.png",
+     "tiznince_1_2.png",
+     "tiznince_1_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "tiznince_2_1.png",
+     "tiznince_2_2.png",
+     "tiznince_2_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "tiznince_3_1.png",
+     "tiznince_3_2.png",
+     "tiznince_3_3.png"
+    ],
+    "ms": [
+     135,
+     225,
+     245
+    ]
+   }
+  ]
+ },
+ "candili": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "candili_1_1.png",
+     "candili_1_2.png",
+     "candili_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "candili_2_1.png",
+     "candili_2_2.png",
+     "candili_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "candili_3_1.png",
+     "candili_3_2.png",
+     "candili_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "vitralin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "vitralin_1_1.png",
+     "vitralin_1_2.png",
+     "vitralin_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "vitralin_2_1.png",
+     "vitralin_2_2.png",
+     "vitralin_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "vitralin_3_1.png",
+     "vitralin_3_2.png",
+     "vitralin_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "hilvan": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "hilvan_1_1.png",
+     "hilvan_1_2.png",
+     "hilvan_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.034
+   },
+   {
+    "frames": [
+     "hilvan_2_1.png",
+     "hilvan_2_2.png",
+     "hilvan_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "hilvan_3_1.png",
+     "hilvan_3_2.png",
+     "hilvan_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "tiznin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "tiznin_1_1.png",
+     "tiznin_1_2.png",
+     "tiznin_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.021
+   },
+   {
+    "frames": [
+     "tiznin_2_1.png",
+     "tiznin_2_2.png",
+     "tiznin_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "tiznin_3_1.png",
+     "tiznin_3_2.png",
+     "tiznin_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "lembris": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "lembris_1_1.png",
+     "lembris_1_2.png",
+     "lembris_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "lembris_2_1.png",
+     "lembris_2_2.png",
+     "lembris_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "lembris_3_1.png",
+     "lembris_3_2.png",
+     "lembris_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "chisquir": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "chisquir_1_1.png",
+     "chisquir_1_2.png",
+     "chisquir_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "chisquir_2_1.png",
+     "chisquir_2_2.png",
+     "chisquir_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.982
+   },
+   {
+    "frames": [
+     "chisquir_3_1.png",
+     "chisquir_3_2.png",
+     "chisquir_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "picantejo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "picantejo_1_1.png",
+     "picantejo_1_2.png",
+     "picantejo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.987
+   },
+   {
+    "frames": [
+     "picantejo_2_1.png",
+     "picantejo_2_2.png",
+     "picantejo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.991
+   },
+   {
+    "frames": [
+     "picantejo_3_1.png",
+     "picantejo_3_2.png",
+     "picantejo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.962
+   }
+  ]
+ },
+ "briseta": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "briseta_1_1.png",
+     "briseta_1_2.png",
+     "briseta_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.011
+   },
+   {
+    "frames": [
+     "briseta_2_1.png",
+     "briseta_2_2.png",
+     "briseta_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "briseta_3_1.png",
+     "briseta_3_2.png",
+     "briseta_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "silbico": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "silbico_1_1.png",
+     "silbico_1_2.png",
+     "silbico_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.173
+   },
+   {
+    "frames": [
+     "silbico_2_1.png",
+     "silbico_2_2.png",
+     "silbico_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "silbico_3_1.png",
+     "silbico_3_2.png",
+     "silbico_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.991
+   }
+  ]
+ },
+ "lanubin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "lanubin_1_1.png",
+     "lanubin_1_2.png",
+     "lanubin_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.9
+   },
+   {
+    "frames": [
+     "lanubin_2_1.png",
+     "lanubin_2_2.png",
+     "lanubin_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.912
+   },
+   {
+    "frames": [
+     "lanubin_3_1.png",
+     "lanubin_3_2.png",
+     "lanubin_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.961
+   }
+  ]
+ },
+ "granujo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "granujo_1_1.png",
+     "granujo_1_2.png",
+     "granujo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "granujo_2_1.png",
+     "granujo_2_2.png",
+     "granujo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "granujo_3_1.png",
+     "granujo_3_2.png",
+     "granujo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.992
+   }
+  ]
+ },
+ "datilo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "datilo_1_1.png",
+     "datilo_1_2.png",
+     "datilo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "datilo_2_1.png",
+     "datilo_2_2.png",
+     "datilo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "datilo_3_1.png",
+     "datilo_3_2.png",
+     "datilo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.959
+   }
+  ]
+ },
+ "voltin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "voltin_1_1.png",
+     "voltin_1_2.png",
+     "voltin_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "voltin_2_1.png",
+     "voltin_2_2.png",
+     "voltin_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.986
+   },
+   {
+    "frames": [
+     "voltin_3_1.png",
+     "voltin_3_2.png",
+     "voltin_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.959
+   }
+  ]
+ },
+ "bambulin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "bambulin_1_1.png",
+     "bambulin_1_2.png",
+     "bambulin_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "bambulin_2_1.png",
+     "bambulin_2_2.png",
+     "bambulin_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "bambulin_3_1.png",
+     "bambulin_3_2.png",
+     "bambulin_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "nivilla": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "nivilla_1_1.png",
+     "nivilla_1_2.png",
+     "nivilla_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.014
+   },
+   {
+    "frames": [
+     "nivilla_2_1.png",
+     "nivilla_2_2.png",
+     "nivilla_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "nivilla_3_1.png",
+     "nivilla_3_2.png",
+     "nivilla_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "saiga": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "saiga_1_1.png",
+     "saiga_1_2.png",
+     "saiga_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.729
+   },
+   {
+    "frames": [
+     "saiga_2_1.png",
+     "saiga_2_2.png",
+     "saiga_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.824
+   },
+   {
+    "frames": [
+     "saiga_3_1.png",
+     "saiga_3_2.png",
+     "saiga_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "okapi": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "okapi_1_1.png",
+     "okapi_1_2.png",
+     "okapi_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.744
+   },
+   {
+    "frames": [
+     "okapi_2_1.png",
+     "okapi_2_2.png",
+     "okapi_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "okapi_3_1.png",
+     "okapi_3_2.png",
+     "okapi_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.995
+   }
+  ]
+ },
+ "binturong": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "binturong_1_1.png",
+     "binturong_1_2.png",
+     "binturong_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.769
+   },
+   {
+    "frames": [
+     "binturong_2_1.png",
+     "binturong_2_2.png",
+     "binturong_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "binturong_3_1.png",
+     "binturong_3_2.png",
+     "binturong_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "solenodonte": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "solenodonte_1_1.png",
+     "solenodonte_1_2.png",
+     "solenodonte_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.912
+   },
+   {
+    "frames": [
+     "solenodonte_2_1.png",
+     "solenodonte_2_2.png",
+     "solenodonte_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.973
+   },
+   {
+    "frames": [
+     "solenodonte_3_1.png",
+     "solenodonte_3_2.png",
+     "solenodonte_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "desman": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "desman_1_1.png",
+     "desman_1_2.png",
+     "desman_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.756
+   },
+   {
+    "frames": [
+     "desman_2_1.png",
+     "desman_2_2.png",
+     "desman_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "desman_3_1.png",
+     "desman_3_2.png",
+     "desman_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "secretario": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "secretario_1_1.png",
+     "secretario_1_2.png",
+     "secretario_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.693
+   },
+   {
+    "frames": [
+     "secretario_2_1.png",
+     "secretario_2_2.png",
+     "secretario_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "secretario_3_1.png",
+     "secretario_3_2.png",
+     "secretario_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "potoo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "potoo_1_1.png",
+     "potoo_1_2.png",
+     "potoo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.699
+   },
+   {
+    "frames": [
+     "potoo_2_1.png",
+     "potoo_2_2.png",
+     "potoo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.937
+   },
+   {
+    "frames": [
+     "potoo_3_1.png",
+     "potoo_3_2.png",
+     "potoo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "kakapo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "kakapo_1_1.png",
+     "kakapo_1_2.png",
+     "kakapo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.7
+   },
+   {
+    "frames": [
+     "kakapo_2_1.png",
+     "kakapo_2_2.png",
+     "kakapo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.821
+   },
+   {
+    "frames": [
+     "kakapo_3_1.png",
+     "kakapo_3_2.png",
+     "kakapo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "olm": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "olm_1_1.png",
+     "olm_1_2.png",
+     "olm_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.893
+   },
+   {
+    "frames": [
+     "olm_2_1.png",
+     "olm_2_2.png",
+     "olm_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "olm_3_1.png",
+     "olm_3_2.png",
+     "olm_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "glaucus": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "glaucus_1_1.png",
+     "glaucus_1_2.png",
+     "glaucus_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.698
+   },
+   {
+    "frames": [
+     "glaucus_2_1.png",
+     "glaucus_2_2.png",
+     "glaucus_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "glaucus_3_1.png",
+     "glaucus_3_2.png",
+     "glaucus_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "limulo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "limulo_1_1.png",
+     "limulo_1_2.png",
+     "limulo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.876
+   },
+   {
+    "frames": [
+     "limulo_2_1.png",
+     "limulo_2_2.png",
+     "limulo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   },
+   {
+    "frames": [
+     "limulo_3_1.png",
+     "limulo_3_2.png",
+     "limulo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "sifonoforo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "sifonoforo_1_1.png",
+     "sifonoforo_1_2.png",
+     "sifonoforo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.814
+   },
+   {
+    "frames": [
+     "sifonoforo_2_1.png",
+     "sifonoforo_2_2.png",
+     "sifonoforo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.982
+   },
+   {
+    "frames": [
+     "sifonoforo_3_1.png",
+     "sifonoforo_3_2.png",
+     "sifonoforo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.075
+   }
+  ]
+ },
+ "jirafa": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "jirafa_1_1.png",
+     "jirafa_1_2.png",
+     "jirafa_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.798
+   },
+   {
+    "frames": [
+     "jirafa_2_1.png",
+     "jirafa_2_2.png",
+     "jirafa_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.965
+   },
+   {
+    "frames": [
+     "jirafa_3_1.png",
+     "jirafa_3_2.png",
+     "jirafa_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 1.09
+   }
+  ]
+ },
+ "garuda": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "garuda_1_1.png",
+     "garuda_1_2.png",
+     "garuda_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.688
+   },
+   {
+    "frames": [
+     "garuda_2_1.png",
+     "garuda_2_2.png",
+     "garuda_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.878
+   },
+   {
+    "frames": [
+     "garuda_3_1.png",
+     "garuda_3_2.png",
+     "garuda_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.992
+   }
+  ]
+ },
+ "kelpie": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "kelpie_1_1.png",
+     "kelpie_1_2.png",
+     "kelpie_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.78
+   },
+   {
+    "frames": [
+     "kelpie_2_1.png",
+     "kelpie_2_2.png",
+     "kelpie_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.843
+   },
+   {
+    "frames": [
+     "kelpie_3_1.png",
+     "kelpie_3_2.png",
+     "kelpie_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "gorgona": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "gorgona_1_1.png",
+     "gorgona_1_2.png",
+     "gorgona_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.776
+   },
+   {
+    "frames": [
+     "gorgona_2_1.png",
+     "gorgona_2_2.png",
+     "gorgona_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.862
+   },
+   {
+    "frames": [
+     "gorgona_3_1.png",
+     "gorgona_3_2.png",
+     "gorgona_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.967
+   }
+  ]
+ },
+ "hipocampo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "hipocampo_1_1.png",
+     "hipocampo_1_2.png",
+     "hipocampo_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.828
+   },
+   {
+    "frames": [
+     "hipocampo_2_1.png",
+     "hipocampo_2_2.png",
+     "hipocampo_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.978
+   },
+   {
+    "frames": [
+     "hipocampo_3_1.png",
+     "hipocampo_3_2.png",
+     "hipocampo_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "esfinge": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "esfinge_1_1.png",
+     "esfinge_1_2.png",
+     "esfinge_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.709
+   },
+   {
+    "frames": [
+     "esfinge_2_1.png",
+     "esfinge_2_2.png",
+     "esfinge_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.919
+   },
+   {
+    "frames": [
+     "esfinge_3_1.png",
+     "esfinge_3_2.png",
+     "esfinge_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.983
+   }
+  ]
+ },
+ "sleipnir": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "sleipnir_1_1.png",
+     "sleipnir_1_2.png",
+     "sleipnir_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.746
+   },
+   {
+    "frames": [
+     "sleipnir_2_1.png",
+     "sleipnir_2_2.png",
+     "sleipnir_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.95
+   },
+   {
+    "frames": [
+     "sleipnir_3_1.png",
+     "sleipnir_3_2.png",
+     "sleipnir_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "quimera": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "quimera_1_1.png",
+     "quimera_1_2.png",
+     "quimera_1_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.777
+   },
+   {
+    "frames": [
+     "quimera_2_1.png",
+     "quimera_2_2.png",
+     "quimera_2_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ],
+    "scale": 0.88
+   },
+   {
+    "frames": [
+     "quimera_3_1.png",
+     "quimera_3_2.png",
+     "quimera_3_3.png"
+    ],
+    "ms": [
+     140,
+     175,
+     245
+    ]
+   }
+  ]
+ },
+ "copelia": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "copelia_1_1.png",
+     "copelia_1_2.png",
+     "copelia_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "copelia_2_1.png",
+     "copelia_2_2.png",
+     "copelia_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "copelia_3_1.png",
+     "copelia_3_2.png",
+     "copelia_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.979
+   }
+  ]
+ },
+ "ampolin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ampolin_1_1.png",
+     "ampolin_1_2.png",
+     "ampolin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.884
+   },
+   {
+    "frames": [
+     "ampolin_2_1.png",
+     "ampolin_2_2.png",
+     "ampolin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.962
+   },
+   {
+    "frames": [
+     "ampolin_3_1.png",
+     "ampolin_3_2.png",
+     "ampolin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "mielun": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "mielun_1_1.png",
+     "mielun_1_2.png",
+     "mielun_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.983
+   },
+   {
+    "frames": [
+     "mielun_2_1.png",
+     "mielun_2_2.png",
+     "mielun_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.09
+   },
+   {
+    "frames": [
+     "mielun_3_1.png",
+     "mielun_3_2.png",
+     "mielun_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "puntazul": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "puntazul_1_1.png",
+     "puntazul_1_2.png",
+     "puntazul_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.893
+   },
+   {
+    "frames": [
+     "puntazul_2_1.png",
+     "puntazul_2_2.png",
+     "puntazul_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.062
+   },
+   {
+    "frames": [
+     "puntazul_3_1.png",
+     "puntazul_3_2.png",
+     "puntazul_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.022
+   }
+  ]
+ },
+ "dedaluz": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "dedaluz_1_1.png",
+     "dedaluz_1_2.png",
+     "dedaluz_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.904
+   },
+   {
+    "frames": [
+     "dedaluz_2_1.png",
+     "dedaluz_2_2.png",
+     "dedaluz_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.067
+   },
+   {
+    "frames": [
+     "dedaluz_3_1.png",
+     "dedaluz_3_2.png",
+     "dedaluz_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.989
+   }
+  ]
+ },
+ "salpetin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "salpetin_1_1.png",
+     "salpetin_1_2.png",
+     "salpetin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.951
+   },
+   {
+    "frames": [
+     "salpetin_2_1.png",
+     "salpetin_2_2.png",
+     "salpetin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.119
+   },
+   {
+    "frames": [
+     "salpetin_3_1.png",
+     "salpetin_3_2.png",
+     "salpetin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.989
+   }
+  ]
+ },
+ "alevuela": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "alevuela_1_1.png",
+     "alevuela_1_2.png",
+     "alevuela_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "alevuela_2_1.png",
+     "alevuela_2_2.png",
+     "alevuela_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.023
+   },
+   {
+    "frames": [
+     "alevuela_3_1.png",
+     "alevuela_3_2.png",
+     "alevuela_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.011
+   }
+  ]
+ },
+ "limicota": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "limicota_1_1.png",
+     "limicota_1_2.png",
+     "limicota_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.896
+   },
+   {
+    "frames": [
+     "limicota_2_1.png",
+     "limicota_2_2.png",
+     "limicota_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.078
+   },
+   {
+    "frames": [
+     "limicota_3_1.png",
+     "limicota_3_2.png",
+     "limicota_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.011
+   }
+  ]
+ },
+ "malurin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "malurin_1_1.png",
+     "malurin_1_2.png",
+     "malurin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.837
+   },
+   {
+    "frames": [
+     "malurin_2_1.png",
+     "malurin_2_2.png",
+     "malurin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.093
+   },
+   {
+    "frames": [
+     "malurin_3_1.png",
+     "malurin_3_2.png",
+     "malurin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.011
+   }
+  ]
+ },
+ "aguijin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "aguijin_1_1.png",
+     "aguijin_1_2.png",
+     "aguijin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.891
+   },
+   {
+    "frames": [
+     "aguijin_2_1.png",
+     "aguijin_2_2.png",
+     "aguijin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.985
+   },
+   {
+    "frames": [
+     "aguijin_3_1.png",
+     "aguijin_3_2.png",
+     "aguijin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.08
+   }
+  ]
+ },
+ "hocimiel": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "hocimiel_1_1.png",
+     "hocimiel_1_2.png",
+     "hocimiel_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.959
+   },
+   {
+    "frames": [
+     "hocimiel_2_1.png",
+     "hocimiel_2_2.png",
+     "hocimiel_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "hocimiel_3_1.png",
+     "hocimiel_3_2.png",
+     "hocimiel_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "cofrillo": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "cofrillo_1_1.png",
+     "cofrillo_1_2.png",
+     "cofrillo_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.926
+   },
+   {
+    "frames": [
+     "cofrillo_2_1.png",
+     "cofrillo_2_2.png",
+     "cofrillo_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "cofrillo_3_1.png",
+     "cofrillo_3_2.png",
+     "cofrillo_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.08
+   }
+  ]
+ },
+ "pepitinta": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "pepitinta_1_1.png",
+     "pepitinta_1_2.png",
+     "pepitinta_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.911
+   },
+   {
+    "frames": [
+     "pepitinta_2_1.png",
+     "pepitinta_2_2.png",
+     "pepitinta_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.981
+   },
+   {
+    "frames": [
+     "pepitinta_3_1.png",
+     "pepitinta_3_2.png",
+     "pepitinta_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.056
+   }
+  ]
+ },
+ "kentrito": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "kentrito_1_1.png",
+     "kentrito_1_2.png",
+     "kentrito_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.884
+   },
+   {
+    "frames": [
+     "kentrito_2_1.png",
+     "kentrito_2_2.png",
+     "kentrito_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.058
+   },
+   {
+    "frames": [
+     "kentrito_3_1.png",
+     "kentrito_3_2.png",
+     "kentrito_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.056
+   }
+  ]
+ },
+ "miraboc": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "miraboc_1_1.png",
+     "miraboc_1_2.png",
+     "miraboc_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.907
+   },
+   {
+    "frames": [
+     "miraboc_2_1.png",
+     "miraboc_2_2.png",
+     "miraboc_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.975
+   },
+   {
+    "frames": [
+     "miraboc_3_1.png",
+     "miraboc_3_2.png",
+     "miraboc_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "azulejoz": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "azulejoz_1_1.png",
+     "azulejoz_1_2.png",
+     "azulejoz_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.883
+   },
+   {
+    "frames": [
+     "azulejoz_2_1.png",
+     "azulejoz_2_2.png",
+     "azulejoz_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.016
+   },
+   {
+    "frames": [
+     "azulejoz_3_1.png",
+     "azulejoz_3_2.png",
+     "azulejoz_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.08
+   }
+  ]
+ },
+ "abanicoz": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "abanicoz_1_1.png",
+     "abanicoz_1_2.png",
+     "abanicoz_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.943
+   },
+   {
+    "frames": [
+     "abanicoz_2_1.png",
+     "abanicoz_2_2.png",
+     "abanicoz_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "abanicoz_3_1.png",
+     "abanicoz_3_2.png",
+     "abanicoz_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.044
+   }
+  ]
+ },
+ "nivipata": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "nivipata_1_1.png",
+     "nivipata_1_2.png",
+     "nivipata_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.945
+   },
+   {
+    "frames": [
+     "nivipata_2_1.png",
+     "nivipata_2_2.png",
+     "nivipata_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "nivipata_3_1.png",
+     "nivipata_3_2.png",
+     "nivipata_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "mantilla": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "mantilla_1_1.png",
+     "mantilla_1_2.png",
+     "mantilla_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.877
+   },
+   {
+    "frames": [
+     "mantilla_2_1.png",
+     "mantilla_2_2.png",
+     "mantilla_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.949
+   },
+   {
+    "frames": [
+     "mantilla_3_1.png",
+     "mantilla_3_2.png",
+     "mantilla_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.044
+   }
+  ]
+ },
+ "chaplin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "chaplin_1_1.png",
+     "chaplin_1_2.png",
+     "chaplin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "chaplin_2_1.png",
+     "chaplin_2_2.png",
+     "chaplin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.057
+   },
+   {
+    "frames": [
+     "chaplin_3_1.png",
+     "chaplin_3_2.png",
+     "chaplin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.056
+   }
+  ]
+ },
+ "felparin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "felparin_1_1.png",
+     "felparin_1_2.png",
+     "felparin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.977
+   },
+   {
+    "frames": [
+     "felparin_2_1.png",
+     "felparin_2_2.png",
+     "felparin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "felparin_3_1.png",
+     "felparin_3_2.png",
+     "felparin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.012
+   }
+  ]
+ },
+ "yelmito": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "yelmito_1_1.png",
+     "yelmito_1_2.png",
+     "yelmito_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.893
+   },
+   {
+    "frames": [
+     "yelmito_2_1.png",
+     "yelmito_2_2.png",
+     "yelmito_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "yelmito_3_1.png",
+     "yelmito_3_2.png",
+     "yelmito_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   }
+  ]
+ },
+ "ganchito": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "ganchito_1_1.png",
+     "ganchito_1_2.png",
+     "ganchito_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.944
+   },
+   {
+    "frames": [
+     "ganchito_2_1.png",
+     "ganchito_2_2.png",
+     "ganchito_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.982
+   },
+   {
+    "frames": [
+     "ganchito_3_1.png",
+     "ganchito_3_2.png",
+     "ganchito_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.044
+   }
+  ]
+ },
+ "sulfurin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "sulfurin_1_1.png",
+     "sulfurin_1_2.png",
+     "sulfurin_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.912
+   },
+   {
+    "frames": [
+     "sulfurin_2_1.png",
+     "sulfurin_2_2.png",
+     "sulfurin_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 0.94
+   },
+   {
+    "frames": [
+     "sulfurin_3_1.png",
+     "sulfurin_3_2.png",
+     "sulfurin_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.044
+   }
+  ]
+ },
+ "tintagota": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "tintagota_1_1.png",
+     "tintagota_1_2.png",
+     "tintagota_1_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "tintagota_2_1.png",
+     "tintagota_2_2.png",
+     "tintagota_2_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ]
+   },
+   {
+    "frames": [
+     "tintagota_3_1.png",
+     "tintagota_3_2.png",
+     "tintagota_3_3.png"
+    ],
+    "ms": [
+     120,
+     160,
+     230
+    ],
+    "scale": 1.044
+   }
+  ]
+ },
+ "sierpita": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "sierpita_1_pre.png",
+     "sierpita_1_acc.png",
+     "sierpita_1_pre.png",
+     "sierpita_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.255
+   },
+   {
+    "frames": [
+     "sierpita_2_pre.png",
+     "sierpita_2_acc.png",
+     "sierpita_2_pre.png",
+     "sierpita_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.356
+   },
+   {
+    "frames": [
+     "sierpita_3_pre.png",
+     "sierpita_3_acc.png",
+     "sierpita_3_pre.png",
+     "sierpita_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.114
+   }
+  ]
+ },
+ "calderinix": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "calderinix_1_pre.png",
+     "calderinix_1_acc.png",
+     "calderinix_1_pre.png",
+     "calderinix_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "calderinix_2_pre.png",
+     "calderinix_2_acc.png",
+     "calderinix_2_pre.png",
+     "calderinix_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "calderinix_3_pre.png",
+     "calderinix_3_acc.png",
+     "calderinix_3_pre.png",
+     "calderinix_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ]
+   }
+  ]
+ },
+ "muesquin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "muesquin_1_pre.png",
+     "muesquin_1_acc.png",
+     "muesquin_1_pre.png",
+     "muesquin_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.083
+   },
+   {
+    "frames": [
+     "muesquin_2_pre.png",
+     "muesquin_2_acc.png",
+     "muesquin_2_pre.png",
+     "muesquin_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.188
+   },
+   {
+    "frames": [
+     "muesquin_3_pre.png",
+     "muesquin_3_acc.png",
+     "muesquin_3_pre.png",
+     "muesquin_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.27
+   }
+  ]
+ },
+ "morulin": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "morulin_1_pre.png",
+     "morulin_1_acc.png",
+     "morulin_1_pre.png",
+     "morulin_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.088
+   },
+   {
+    "frames": [
+     "morulin_2_pre.png",
+     "morulin_2_acc.png",
+     "morulin_2_pre.png",
+     "morulin_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.264
+   },
+   {
+    "frames": [
+     "morulin_3_pre.png",
+     "morulin_3_acc.png",
+     "morulin_3_pre.png",
+     "morulin_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.23
+   }
+  ]
+ },
+ "musguito": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "musguito_1_pre.png",
+     "musguito_1_acc.png",
+     "musguito_1_pre.png",
+     "musguito_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 0.96
+   },
+   {
+    "frames": [
+     "musguito_2_pre.png",
+     "musguito_2_acc.png",
+     "musguito_2_pre.png",
+     "musguito_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "musguito_3_pre.png",
+     "musguito_3_acc.png",
+     "musguito_3_pre.png",
+     "musguito_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.089
+   }
+  ]
+ },
+ "silbita": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "silbita_1_pre.png",
+     "silbita_1_acc.png",
+     "silbita_1_pre.png",
+     "silbita_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ]
+   },
+   {
+    "frames": [
+     "silbita_2_pre.png",
+     "silbita_2_acc.png",
+     "silbita_2_pre.png",
+     "silbita_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.144
+   },
+   {
+    "frames": [
+     "silbita_3_pre.png",
+     "silbita_3_acc.png",
+     "silbita_3_pre.png",
+     "silbita_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.049
+   }
+  ]
+ },
+ "foseta": {
+  "cell": 192,
+  "anchor": [
+   96,
+   176
+  ],
+  "stages": [
+   {
+    "frames": [
+     "foseta_1_pre.png",
+     "foseta_1_acc.png",
+     "foseta_1_pre.png",
+     "foseta_1_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.119
+   },
+   {
+    "frames": [
+     "foseta_2_pre.png",
+     "foseta_2_acc.png",
+     "foseta_2_pre.png",
+     "foseta_2_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.374
+   },
+   {
+    "frames": [
+     "foseta_3_pre.png",
+     "foseta_3_acc.png",
+     "foseta_3_pre.png",
+     "foseta_3_rep.png"
+    ],
+    "ms": [
+     110,
+     170,
+     110,
+     240
+    ],
+    "scale": 1.343
+   }
+  ]
+ }
+}

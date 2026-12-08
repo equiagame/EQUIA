@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EQUIA - Comprobar partida</title>
+<style>
+  body { margin: 0; background: #0f0b1a; color: #e8e4f4; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px; }
+  h1 { color: #ffd166; font-size: 22px; }
+  .caja { background: #1c1630; border: 1px solid #3a3058; border-radius: 10px; padding: 14px 16px; margin: 14px 0; }
+  .ok { color: #7cf29a; } .mal { color: #ff6b8b; } .aviso { color: #ffd166; }
+  code { background: #2a2244; padding: 1px 6px; border-radius: 4px; }
+  button { background: #ffd166; color: #1b1424; border: 0; border-radius: 8px; padding: 10px 14px; font-weight: 700; cursor: pointer; margin: 6px 6px 0 0; }
+  button.sec { background: #3a3058; color: #e8e4f4; }
+  textarea { width: 100%; height: 120px; background: #120e20; color: #e8e4f4; border: 1px solid #3a3058; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+<h1>EQUIA · Comprobar la partida guardada</h1>
+<div class="caja" id="donde"></div>
+<div class="caja" id="estado">Buscando...</div>
+<div class="caja">
+  <b>Copia de seguridad</b><br>
+  <button id="bajar">Descargar copia de la partida</button>
+  <p style="margin:10px 0 4px">Restaurar una copia: elige el archivo descargado <input type="file" id="arch" accept=".json,application/json"> o pega aquí su contenido:</p>
+  <textarea id="txt" placeholder="{...}"></textarea>
+  <button class="sec" id="restaurar">Restaurar esta copia</button>
+  <div id="res"></div>
+</div>
+<p><a href="index.html" style="color:#ffd166">Volver al juego</a></p>
+</main>
+<script>
+// Solo lee el guardado de ESTE navegador y ESTA direccion. No cambia nada salvo que pulses "Restaurar".
+const KEY = 'pixelia_save_v1';
+const $ = id => document.getElementById(id);
+$('donde').innerHTML = 'Estás en: <code>' + location.href.replace(/recuperar\.html.*$/, '') + '</code><br>' +
+  (location.protocol === 'file:' ? '<span class="mal">Has abierto el archivo directamente. Las partidas guardadas así no se ven desde el juego normal. Abre JUGAR.bat y entra en <code>http://localhost:8080/recuperar.html</code>.</span>'
+   : location.host === 'localhost:8080' ? '<span class="ok">Es la dirección normal del juego (JUGAR.bat).</span>' : '<span class="aviso">No es la dirección habitual (http://localhost:8080). Tu partida puede estar guardada en la otra.</span>');
+let raw = null;
+try { raw = localStorage.getItem(KEY); } catch (e) { $('estado').innerHTML = '<span class="mal">El navegador no deja leer el almacenamiento: ' + e.message + '</span>'; }
+if (raw != null) {
+  try {
+    const s = JSON.parse(raw);
+    const caps = s.st >= 90 ? 'historia terminada' : 'capítulo ' + (s.st < 10 ? 1 : s.st < 30 ? 2 : s.st < 40 ? 3 : s.st < 50 ? 4 : s.st < 60 ? 5 : s.st < 70 ? 6 : s.st < 80 ? 7 : 8);
+    $('estado').innerHTML = '<span class="ok"><b>¡Tu partida está aquí!</b></span><br>' +
+      'Nombre: <b>' + String(s.name || '?').replace(/[<>&]/g, '') + '</b> · Bando: ' + (s.faction || '?') + ' · ' + caps + '<br>' +
+      'Equipo: ' + (s.team || []).length + ' ecos · Medallas: ' + (s.medals || []).length + ' · Lugar: ' + (s.map || '?') + '<br>' +
+      'Tamaño: ' + (raw.length / 1024).toFixed(1) + ' KB. Si el juego no muestra CONTINUAR en esta misma dirección, cuéntamelo con esta información.';
+  } catch (e) {
+    $('estado').innerHTML = '<span class="mal"><b>Hay una partida guardada, pero está dañada</b> (' + e.message + ').</span><br>Tamaño: ' + (raw.length / 1024).toFixed(1) + ' KB. Descarga la copia de abajo y pásamela para intentar recuperarla. No empieces una partida nueva.';
+  }
+} else if (!$('estado').innerHTML.includes('mal')) {
+  $('estado').innerHTML = '<span class="aviso"><b>En esta dirección y en este navegador no hay ninguna partida guardada.</b></span><br>' +
+    'Prueba a abrir esta misma página en el otro navegador que uses, o en <code>http://127.0.0.1:8080/recuperar.html</code> si alguna vez jugaste desde ahí.';
+}
+$('bajar').onclick = () => {
+  if (raw == null) { alert('Aquí no hay partida que copiar.'); return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([raw], { type: 'application/json' }));
+  a.download = 'equia-partida-' + new Date().toISOString().slice(0, 10) + '.json'; a.click();
+};
+$('arch').onchange = e => { const f = e.target.files[0]; if (f) f.text().then(t => { $('txt').value = t; }); };
+$('restaurar').onclick = () => {
+  const t = $('txt').value.trim();
+  try { const s = JSON.parse(t); if (!s || !s.team) throw new Error('no parece una partida de EQUIA'); } catch (e) { $('res').innerHTML = '<span class="mal">No es una copia válida: ' + e.message + '</span>'; return; }
+  if (raw != null && !confirm('Ya hay una partida en esta dirección. ¿Reemplazarla por la copia?')) return;
+  localStorage.setItem(KEY, t); $('res').innerHTML = '<span class="ok">Partida restaurada. Vuelve al juego y pulsa CONTINUAR.</span>';
+};
+</script>
+</body>
+</html>

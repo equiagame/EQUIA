@@ -1,0 +1,618 @@
+{
+"luz_arbol": [
+61,
+62
+],
+"luz_arbol_s": [
+45,
+46
+],
+"luz_casa": [
+91,
+86
+],
+"luz_elemento": [
+37,
+36
+],
+"luz_elemento_s": [
+27,
+26
+],
+"luz_hierba": [
+23,
+17
+],
+"sombra_arbol": [
+63,
+62
+],
+"sombra_arbol_s": [
+46,
+46
+],
+"sombra_casa": [
+90,
+86
+],
+"sombra_elemento": [
+36,
+36
+],
+"sombra_elemento_s": [
+26,
+26
+],
+"sombra_hierba": [
+24,
+17
+],
+"arena_arbol": [
+61,
+62
+],
+"arena_arbol_s": [
+46,
+46
+],
+"arena_casa": [
+94,
+86
+],
+"arena_elemento": [
+36,
+36
+],
+"arena_elemento_s": [
+26,
+26
+],
+"arena_hierba": [
+23,
+17
+],
+"fuego_arbol": [
+61,
+62
+],
+"fuego_arbol_s": [
+45,
+46
+],
+"fuego_casa": [
+90,
+86
+],
+"fuego_elemento": [
+42,
+36
+],
+"fuego_elemento_s": [
+31,
+26
+],
+"fuego_hierba": [
+23,
+17
+],
+"verde_arbol": [
+61,
+62
+],
+"verde_arbol_s": [
+45,
+46
+],
+"verde_arbol2": [
+63,
+62
+],
+"verde_arbol2_s": [
+46,
+46
+],
+"verde_hierba": [
+23,
+17
+],
+"verde_casa": [
+91,
+86
+],
+"verde_casa_l": [
+124,
+117
+],
+"verde_casa_xs": [
+60,
+56
+],
+"bosque_arbol": [
+61,
+62
+],
+"bosque_arbol_s": [
+45,
+46
+],
+"bosque_arbol2": [
+63,
+62
+],
+"bosque_arbol2_s": [
+46,
+46
+],
+"bosque_hierba": [
+23,
+17
+],
+"bosque_casa": [
+91,
+86
+],
+"bosque_casa_l": [
+124,
+117
+],
+"bosque_casa_xs": [
+60,
+56
+],
+"lago_arbol": [
+61,
+62
+],
+"lago_arbol_s": [
+45,
+46
+],
+"lago_arbol2": [
+63,
+62
+],
+"lago_arbol2_s": [
+46,
+46
+],
+"lago_hierba": [
+23,
+17
+],
+"lago_casa": [
+91,
+86
+],
+"lago_casa_l": [
+124,
+117
+],
+"lago_casa_xs": [
+60,
+56
+],
+"ceniza_arbol": [
+61,
+62
+],
+"ceniza_arbol_s": [
+45,
+46
+],
+"ceniza_arbol2": [
+63,
+62
+],
+"ceniza_arbol2_s": [
+46,
+46
+],
+"ceniza_hierba": [
+23,
+17
+],
+"ceniza_casa": [
+91,
+86
+],
+"ceniza_casa_l": [
+124,
+117
+],
+"ceniza_casa_xs": [
+60,
+56
+],
+"noche_arbol": [
+61,
+62
+],
+"noche_arbol_s": [
+45,
+46
+],
+"noche_arbol2": [
+63,
+62
+],
+"noche_arbol2_s": [
+46,
+46
+],
+"noche_hierba": [
+23,
+17
+],
+"noche_casa": [
+91,
+86
+],
+"noche_casa_l": [
+124,
+117
+],
+"noche_casa_xs": [
+60,
+56
+],
+"pico_arbol": [
+61,
+62
+],
+"pico_arbol_s": [
+45,
+46
+],
+"pico_arbol2": [
+63,
+62
+],
+"pico_arbol2_s": [
+46,
+46
+],
+"pico_hierba": [
+23,
+17
+],
+"pico_casa": [
+91,
+86
+],
+"pico_casa_l": [
+124,
+117
+],
+"pico_casa_xs": [
+60,
+56
+],
+"verde_arbol_xs": [
+34,
+34
+],
+"verde_arbol2_xs": [
+34,
+34
+],
+"bosque_arbol_xs": [
+34,
+34
+],
+"bosque_arbol2_xs": [
+34,
+34
+],
+"lago_arbol_xs": [
+34,
+34
+],
+"lago_arbol2_xs": [
+34,
+34
+],
+"ceniza_arbol_xs": [
+34,
+34
+],
+"ceniza_arbol2_xs": [
+34,
+34
+],
+"noche_arbol_xs": [
+34,
+34
+],
+"noche_arbol2_xs": [
+34,
+34
+],
+"pico_arbol_xs": [
+34,
+34
+],
+"pico_arbol2_xs": [
+34,
+34
+],
+"costa_arbol": [
+61,
+62
+],
+"costa_arbol_s": [
+45,
+46
+],
+"costa_arbol2": [
+63,
+62
+],
+"costa_arbol2_s": [
+46,
+46
+],
+"costa_arbol_xs": [
+34,
+34
+],
+"costa_arbol2_xs": [
+34,
+34
+],
+"costa_hierba": [
+23,
+17
+],
+"costa_casa": [
+91,
+86
+],
+"costa_casa_l": [
+124,
+117
+],
+"costa_casa_xs": [
+60,
+56
+],
+"nieve_arbol": [
+61,
+62
+],
+"nieve_arbol_s": [
+45,
+46
+],
+"nieve_arbol2": [
+63,
+62
+],
+"nieve_arbol2_s": [
+46,
+46
+],
+"nieve_arbol_xs": [
+34,
+34
+],
+"nieve_arbol2_xs": [
+34,
+34
+],
+"nieve_hierba": [
+23,
+17
+],
+"nieve_casa": [
+91,
+86
+],
+"nieve_casa_l": [
+124,
+117
+],
+"nieve_casa_xs": [
+60,
+56
+],
+"ciudad_arbol": [
+61,
+62
+],
+"ciudad_arbol_s": [
+45,
+46
+],
+"ciudad_arbol2": [
+63,
+62
+],
+"ciudad_arbol2_s": [
+46,
+46
+],
+"ciudad_arbol_xs": [
+34,
+34
+],
+"ciudad_arbol2_xs": [
+34,
+34
+],
+"ciudad_hierba": [
+23,
+17
+],
+"ciudad_casa": [
+91,
+86
+],
+"ciudad_casa_l": [
+124,
+117
+],
+"ciudad_casa_xs": [
+60,
+56
+],
+"ruinas_arbol": [
+61,
+62
+],
+"ruinas_arbol_s": [
+45,
+46
+],
+"ruinas_arbol2": [
+63,
+62
+],
+"ruinas_arbol2_s": [
+46,
+46
+],
+"ruinas_arbol_xs": [
+34,
+34
+],
+"ruinas_arbol2_xs": [
+34,
+34
+],
+"ruinas_hierba": [
+23,
+17
+],
+"ruinas_casa": [
+91,
+86
+],
+"ruinas_casa_l": [
+124,
+117
+],
+"ruinas_casa_xs": [
+60,
+56
+],
+"brasa_arbol": [
+61,
+62
+],
+"brasa_arbol_s": [
+45,
+46
+],
+"brasa_arbol2": [
+63,
+62
+],
+"brasa_arbol2_s": [
+46,
+46
+],
+"brasa_arbol_xs": [
+34,
+34
+],
+"brasa_arbol2_xs": [
+34,
+34
+],
+"brasa_hierba": [
+23,
+17
+],
+"brasa_casa": [
+91,
+86
+],
+"brasa_casa_l": [
+124,
+117
+],
+"brasa_casa_xs": [
+60,
+56
+],
+"alba_arbol": [
+61,
+62
+],
+"alba_arbol_s": [
+45,
+46
+],
+"alba_arbol2": [
+63,
+62
+],
+"alba_arbol2_s": [
+46,
+46
+],
+"alba_arbol_xs": [
+34,
+34
+],
+"alba_arbol2_xs": [
+34,
+34
+],
+"alba_hierba": [
+23,
+17
+],
+"alba_casa": [
+91,
+86
+],
+"alba_casa_l": [
+124,
+117
+],
+"alba_casa_xs": [
+60,
+56
+],
+"umbrio_arbol": [
+61,
+62
+],
+"umbrio_arbol_s": [
+45,
+46
+],
+"umbrio_arbol2": [
+63,
+62
+],
+"umbrio_arbol2_s": [
+46,
+46
+],
+"umbrio_arbol_xs": [
+34,
+34
+],
+"umbrio_arbol2_xs": [
+34,
+34
+],
+"umbrio_hierba": [
+23,
+17
+],
+"umbrio_casa": [
+91,
+86
+],
+"umbrio_casa_l": [
+124,
+117
+],
+"umbrio_casa_xs": [
+60,
+56
+]
+}

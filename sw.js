@@ -1,0 +1,29 @@
+// EQUIA: service worker (app instalable y juego sin conexion)
+// - Codigo (html/js/json): primero la red (siempre la version nueva), si no hay conexion, la copia guardada.
+// - Imagenes y sonidos: la copia guardada al momento y se actualiza por detras.
+// - El servidor online (/api/...) y otras webs nunca se guardan.
+const VERSION = 'equia-v1';
+const BASICOS = ['./', './index.html', './manifest.webmanifest', './iconos/icono-192.png'];
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASICOS)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.includes('/api/') || url.pathname.endsWith('/healthz')) return;
+  const codigo = /\.(html|js|json|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
+  if (codigo) {
+    e.respondWith(fetch(req).then(r => {
+      if (r.ok) { const copia = r.clone(); caches.open(VERSION).then(c => c.put(req, copia)); }
+      return r;
+    }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match('./index.html'))));
+    return;
+  }
+  e.respondWith(caches.open(VERSION).then(c => c.match(req).then(enCache => {
+    const red = fetch(req).then(r => { if (r.ok) c.put(req, r.clone()); return r; }).catch(() => enCache);
+    return enCache || red;
+  })));
+});

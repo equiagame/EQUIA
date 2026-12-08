@@ -1,0 +1,1 @@
+Usa seleccion.png como referencia del selector. Para cada opción, carga ilustracion.png y guarda su identificador. Para el personaje del mapa, mapa.png contiene cuatro poses de reposo de 64 × 64 en orden sur, oeste, este y norte. La vista este es un reflejo de oeste. Dibuja con vecino más próximo. Los retratos conservan su transparencia.

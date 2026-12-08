@@ -1,0 +1,3026 @@
+{
+ "elmo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   380,
+   512
+  ]
+ },
+ "aixa": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   313,
+   515
+  ]
+ },
+ "lola": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   283,
+   480
+  ]
+ },
+ "reme": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   229,
+   513
+  ]
+ },
+ "tomas": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   314,
+   535
+  ]
+ },
+ "biel": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   257,
+   527
+  ]
+ },
+ "nico": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   232,
+   499
+  ]
+ },
+ "vera": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   393,
+   539
+  ]
+ },
+ "leo": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   204,
+   523
+  ]
+ },
+ "mar": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   267,
+   472
+  ]
+ },
+ "nadir": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   280,
+   546
+  ]
+ },
+ "nil": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   254,
+   548
+  ]
+ },
+ "uma": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   234,
+   532
+  ]
+ },
+ "iria": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   302,
+   549
+  ]
+ },
+ "sol": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   199,
+   529
+  ]
+ },
+ "teo": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   220,
+   534
+  ]
+ },
+ "aurelio": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   385,
+   524
+  ]
+ },
+ "elara": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   224,
+   520
+  ]
+ },
+ "daro": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   273,
+   523
+  ]
+ },
+ "ines": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   232,
+   522
+  ]
+ },
+ "vesna": {
+  "mapa_bbox": [
+   8,
+   2,
+   56,
+   61
+  ],
+  "ilustracion": [
+   376,
+   584
+  ]
+ },
+ "kael": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   338,
+   587
+  ]
+ },
+ "nera": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   322,
+   573
+  ]
+ },
+ "bruno": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   288,
+   585
+  ]
+ },
+ "soldado": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   313,
+   515
+  ]
+ },
+ "guardia": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   380,
+   512
+  ]
+ },
+ "barquero": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   314,
+   535
+  ]
+ },
+ "barquera": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   232,
+   522
+  ]
+ },
+ "anciano": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   280,
+   546
+  ]
+ },
+ "abuelo": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   314,
+   535
+  ]
+ },
+ "vecina": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   283,
+   480
+  ]
+ },
+ "vecino": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   254,
+   548
+  ]
+ },
+ "madre": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   199,
+   529
+  ]
+ },
+ "residente": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   229,
+   513
+  ]
+ },
+ "nino": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   204,
+   523
+  ]
+ },
+ "mila": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   393,
+   539
+  ]
+ },
+ "nora": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   267,
+   472
+  ]
+ },
+ "damian": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   220,
+   534
+  ]
+ },
+ "raul": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   288,
+   585
+  ]
+ },
+ "tecnica": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   232,
+   522
+  ]
+ },
+ "hugo": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   273,
+   523
+  ]
+ },
+ "rosa": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   267,
+   472
+  ]
+ },
+ "pescadora": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   199,
+   529
+  ]
+ },
+ "nadador": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   254,
+   548
+  ]
+ },
+ "rocio": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   224,
+   520
+  ]
+ },
+ "presentadora": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   302,
+   549
+  ]
+ },
+ "hiedra": {
+  "mapa_bbox": [
+   8,
+   2,
+   56,
+   61
+  ],
+  "ilustracion": [
+   376,
+   584
+  ]
+ },
+ "ignar": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   338,
+   587
+  ]
+ },
+ "marea": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   234,
+   532
+  ]
+ },
+ "voltan": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   288,
+   585
+  ]
+ },
+ "oria": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   232,
+   522
+  ]
+ },
+ "irene": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   313,
+   515
+  ]
+ },
+ "tadeo": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   273,
+   523
+  ]
+ },
+ "selma": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   322,
+   573
+  ]
+ },
+ "nuria": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   234,
+   532
+  ]
+ },
+ "hamid": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   254,
+   548
+  ]
+ },
+ "zaida": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   224,
+   520
+  ]
+ },
+ "aprendiz": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   204,
+   523
+  ]
+ },
+ "valen": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   313,
+   515
+  ]
+ },
+ "ruy": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   380,
+   512
+  ]
+ },
+ "velo": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   229,
+   513
+  ]
+ },
+ "albor": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   314,
+   535
+  ]
+ },
+ "cauce": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   232,
+   499
+  ]
+ },
+ "mateo": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   204,
+   523
+  ]
+ },
+ "albina": {
+  "mapa_bbox": [
+   8,
+   2,
+   56,
+   61
+  ],
+  "ilustracion": [
+   376,
+   584
+  ]
+ },
+ "noe": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   338,
+   587
+  ]
+ },
+ "samira": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   267,
+   472
+  ]
+ },
+ "cefira": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   322,
+   573
+  ]
+ },
+ "fermin": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   288,
+   585
+  ]
+ },
+ "nieves": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   302,
+   549
+  ]
+ },
+ "sibila": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   280,
+   546
+  ]
+ },
+ "aprendiz_a": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   254,
+   548
+  ]
+ },
+ "aprendiz_b": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   393,
+   539
+  ]
+ },
+ "aprendiz_c": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   220,
+   534
+  ]
+ },
+ "aprendiz_d": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   232,
+   522
+  ]
+ },
+ "n_centinela_bruno": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_guarda_del_bosque_lia": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_barquero_de_cala": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_vigia_del_cabo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_vigia_de_la_forja": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_hortelana_brigida": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_lenador_bruno": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_nina_alba": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   181,
+   320
+  ]
+ },
+ "n_abuela_flora": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   143,
+   320
+  ]
+ },
+ "n_cazabichos_teo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_alcaldesa_olmo": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_enfermera_roble": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_viajero": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_tendero_cedro": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_carpintera_encina": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_nino_marco": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_madre_rosa": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_abuelo_ciprian": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_gemela_iris": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   233,
+   320
+  ]
+ },
+ "n_barquero_tome": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_marinero_jonas": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_pescador_viejo": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   156,
+   320
+  ]
+ },
+ "n_marinera_olga": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_pescador_andres": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_surfista_nerea": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_contramaestre_inigo": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_barquera_lua": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_marina": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   181,
+   320
+  ]
+ },
+ "n_viejo_lobo_de_mar": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   156,
+   320
+  ]
+ },
+ "n_nino_de_la_cala": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_navegante_iker": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_enfermero_brisa": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_marinera_cansada": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_tendera_nacar": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_abuelo_de_marina": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   156,
+   320
+  ]
+ },
+ "n_farero_salvio": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_profesora_vela": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_alumno": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_alumna": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   233,
+   320
+  ]
+ },
+ "n_pescadora_ruth": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_nomada_yusuf": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_arqueologo_bastian": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_aguadora_leila": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_jinete_tarik": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_arqueologa_jefa_nora": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_nino_excavador": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   125,
+   320
+  ]
+ },
+ "n_anciana_de_piedrahonda": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   143,
+   320
+  ]
+ },
+ "n_excavadora_pilar": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_epigrafista_lino": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_medium_celia": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_topografo_ruben": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_fundidora_ascen": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_vigia_ruy_hijo": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_ermitano_cendal": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   156,
+   320
+  ]
+ },
+ "n_guardiana_del_fuego_brasa": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_conservador_inigo": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_visitante": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_curandera_duna": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_excavador_agotado": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_tendero_datil": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_nieta_de_ofelia": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   181,
+   320
+  ]
+ },
+ "n_epigrafista_marta": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_viejo_halcon": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_estudiante": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_alpinista_gorka": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_esquiadora_ines": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_guia_de_cordada_erik": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_guia_de_montana": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_nino_del_refugio": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_guardesa_marta": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_alpinista_viejo": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_tendera_escarcha": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_maestro_iceo": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_ermitana_luce": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   189,
+   320
+  ]
+ },
+ "n_fotografa_alba": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_mujer_del_guia": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_alpinista_hugo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_alpinista_vera": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_alpinista_inigo": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_patinadora_hielo": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_patrulla_de_montana_sara": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_patinador": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_anciano_de_escarcha": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_guia_del_museo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_enfermera_aurora": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_esquiador_herido": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_tendero_gelido": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_madre_de_nieves": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_esquiadora_pepa": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_pescador_de_hielo": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_guarda_forestal_elio": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_electricista_volta": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_poeta_brisa": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_guardapuentes_olmo": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_concejal_de_la_luz": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_concejal_de_la_sombra": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_vendedora_ambulante": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_nino_de_concordia": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_bibliotecaria_clio": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_lector": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_archivero": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_profesor_teo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_alumno_aventajado": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   125,
+   320
+  ]
+ },
+ "n_investigadora_lia": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_enfermero_candido": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_tendera_ambar": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_conservadora": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_consejera_iris": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_secretario": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_coleccionista_raul": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_viajera_sol": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_marinero_leon": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_encargado": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_antiguo_lider_casio": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   156,
+   320
+  ]
+ },
+ "n_tendero_marcos": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_padre_de_la_luz": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_madre_de_la_sombra": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_abuela_remedios": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   189,
+   320
+  ]
+ },
+ "n_musico": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_cartografa_ruth": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_albanil": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_peregrina_clara": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_monje_del_alba": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_guardian_del_alba": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_monja_de_la_luz": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_lior": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_guardabosques": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_errante_sin_nombre": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_cazadora_de_setas": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_sombra_sin_nombre": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_tendera_pili": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_madre_de_ivo": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_hermana_de_ivo": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   233,
+   320
+  ]
+ },
+ "n_abuela_robles": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   143,
+   320
+  ]
+ },
+ "n_nino_julio": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   125,
+   320
+  ]
+ },
+ "n_jefa_de_diligencias": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_cartero_anselmo": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_capitana_del_puerto": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_padre": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   158,
+   320
+  ]
+ },
+ "n_hija": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   181,
+   320
+  ]
+ },
+ "n_hombre_de_la_manta": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_madre_joven": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_tendero_salvador": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_hermana_celia": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_nino_de_albor": {
+  "mapa_bbox": [
+   14,
+   2,
+   50,
+   61
+  ],
+  "ilustracion": [
+   149,
+   320
+  ]
+ },
+ "n_tendero_aureo": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_tendera_sin_nombre": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_anciana_ruth": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   189,
+   320
+  ]
+ },
+ "n_huesped": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   148,
+   320
+  ]
+ },
+ "n_aguadora_nema": {
+  "mapa_bbox": [
+   11,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   138,
+   320
+  ]
+ },
+ "n_tendero_zoco": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_tendera_ascua": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_herrero_osmund": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_aprendiz_de_osmund": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "alma": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_vecina_de_corona": {
+  "mapa_bbox": [
+   11,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   194,
+   320
+  ]
+ },
+ "n_nino_de_corona": {
+  "mapa_bbox": [
+   14,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   125,
+   320
+  ]
+ },
+ "n_historiador": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_aspirante": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   238,
+   320
+  ]
+ },
+ "n_enfermera_de_corona": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_entrenadora_retirada": {
+  "mapa_bbox": [
+   9,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   142,
+   320
+  ]
+ },
+ "n_tendero_de_corona": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_guia_del_museo_de_corona": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   132,
+   320
+  ]
+ },
+ "n_abuela_de_corona": {
+  "mapa_bbox": [
+   16,
+   2,
+   47,
+   61
+  ],
+  "ilustracion": [
+   143,
+   320
+  ]
+ },
+ "n_cronista_de_la_liga": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_aspirante_cansado": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_vecino_de_corona": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_aspirante_mireia": {
+  "mapa_bbox": [
+   13,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   141,
+   320
+  ]
+ },
+ "n_tendero_de_la_liga": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ },
+ "n_veterano_ramiro": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_as_celeste": {
+  "mapa_bbox": [
+   12,
+   2,
+   52,
+   61
+  ],
+  "ilustracion": [
+   120,
+   320
+  ]
+ },
+ "n_guardabosques_ivan": {
+  "mapa_bbox": [
+   15,
+   2,
+   49,
+   61
+  ],
+  "ilustracion": [
+   164,
+   320
+  ]
+ },
+ "n_dama_del_laurel": {
+  "mapa_bbox": [
+   12,
+   2,
+   51,
+   61
+  ],
+  "ilustracion": [
+   180,
+   320
+  ]
+ },
+ "n_as_dorado": {
+  "mapa_bbox": [
+   10,
+   2,
+   54,
+   61
+  ],
+  "ilustracion": [
+   184,
+   320
+  ]
+ },
+ "n_campeon_de_pueblo_anselmo": {
+  "mapa_bbox": [
+   9,
+   2,
+   55,
+   61
+  ],
+  "ilustracion": [
+   188,
+   320
+  ]
+ },
+ "n_espeleologa_nuria": {
+  "mapa_bbox": [
+   15,
+   2,
+   48,
+   61
+  ],
+  "ilustracion": [
+   176,
+   320
+  ]
+ },
+ "n_monje_del_laurel": {
+  "mapa_bbox": [
+   10,
+   2,
+   53,
+   61
+  ],
+  "ilustracion": [
+   167,
+   320
+  ]
+ }
+}

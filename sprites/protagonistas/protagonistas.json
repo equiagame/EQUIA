@@ -1,0 +1,70 @@
+{
+  "chico-luz": {
+    "ilustracion": "chico-luz/ilustracion.png",
+    "mapa": "chico-luz/mapa.png",
+    "celda": [
+      64,
+      64
+    ],
+    "orden": [
+      "sur",
+      "oeste",
+      "este",
+      "norte"
+    ],
+    "pose": "reposo",
+    "modo": "Luz",
+    "sexo": "chico"
+  },
+  "chica-luz": {
+    "ilustracion": "chica-luz/ilustracion.png",
+    "mapa": "chica-luz/mapa.png",
+    "celda": [
+      64,
+      64
+    ],
+    "orden": [
+      "sur",
+      "oeste",
+      "este",
+      "norte"
+    ],
+    "pose": "reposo",
+    "modo": "Luz",
+    "sexo": "chica"
+  },
+  "chico-sombra": {
+    "ilustracion": "chico-sombra/ilustracion.png",
+    "mapa": "chico-sombra/mapa.png",
+    "celda": [
+      64,
+      64
+    ],
+    "orden": [
+      "sur",
+      "oeste",
+      "este",
+      "norte"
+    ],
+    "pose": "reposo",
+    "modo": "Sombra",
+    "sexo": "chico"
+  },
+  "chica-sombra": {
+    "ilustracion": "chica-sombra/ilustracion.png",
+    "mapa": "chica-sombra/mapa.png",
+    "celda": [
+      64,
+      64
+    ],
+    "orden": [
+      "sur",
+      "oeste",
+      "este",
+      "norte"
+    ],
+    "pose": "reposo",
+    "modo": "Sombra",
+    "sexo": "chica"
+  }
+}
