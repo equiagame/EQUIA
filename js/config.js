@@ -8,5 +8,5 @@
 //            Cuando juegas en tu PC con JUGAR.bat se usa siempre tu servidor local.
 // =====================================================================
 const EQUIA_CONFIG = {
-  servidor: '',
+  servidor: 'https://equia-zhm6.onrender.com',
 };
