@@ -73,7 +73,7 @@ Object.assign(THEMES, {
 ['costa', 'nieve', 'ciudad', 'ruinas', 'brasa', 'alba', 'umbrio'].forEach(t => {
   if (THEME_SPRITES.includes(t)) return;
   THEME_SPRITES.push(t);
-  for (const k of THEME_OBJS) { const id = t + '_' + k, im = new Image(); im.onload = () => { Biomas.img[id] = im; Biomas._n = (Biomas._n || 0) + 1; }; im.src = 'sprites/biomas/' + id + '.png'; }
+  for (const k of THEME_OBJS) { const id = t + '_' + k; Paquetes.imagen('sprites/biomas/' + id + '.png', im => { Biomas.img[id] = im; Biomas._n = (Biomas._n || 0) + 1; }, () => { }, true); }
 });
 Object.assign(MUNDO_TEMAS, {
   costa: { style: 'pradera', amb: [255, 252, 244], parts: [['mota', 0.06, [255, 255, 255]], ['hoja', 0.03, [120, 180, 120]]], flowers: [[252, 252, 244], [255, 236, 120], [190, 220, 255]], flowerRate: 0.06 },

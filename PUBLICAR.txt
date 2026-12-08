@@ -110,8 +110,10 @@ Escribe tu las contrasenas: nunca se las pases a nadie.
 ------------------------------------------------------------
  ACTUALIZAR EL JUEGO
 ------------------------------------------------------------
- Cambia lo que quieras, y en GitHub Desktop: Commit + Push. La web y el
- servidor se actualizan solos en unos minutos. Las partidas y rangos no se tocan.
+ 1. Si has cambiado o anadido sprites: haz doble clic en ACTUALIZAR_WEB.bat
+    (junta los sprites en paquetes; la web los necesita para cargar rapido).
+ 2. En GitHub Desktop: Commit + Push. La web y el servidor se actualizan solos
+    en unos minutos. Las partidas y rangos no se tocan.
 
 ------------------------------------------------------------
  A TENER EN CUENTA

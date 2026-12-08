@@ -316,23 +316,15 @@ const SpriteImg = {
   built: new Map(), man: {},
   init() {
     for (const id of SPRITE_IDS) ['', '_2', '_3'].forEach(s => this.load('sprites/' + id + s + '.png', true));
-    // protagonistas (sprite del mapa + retrato) segun bando y chico/chica
-    // NPC del reparto: sprites/npc/<id>/{mapa,ilustracion}.png
-    for (const id in NPC_INFO) {
-      this.load('sprites/npc/' + id + '/mapa.png', false); this.load('sprites/npc/' + id + '/ilustracion.png', false);
-      // los que tienen direcciones (el rival): <dir>.png, caminar_<dir>_1..4.png y cuerpo.png
-      if (NPC_INFO[id].dirs) {
-        if (NPC_INFO[id].body) this.load('sprites/npc/' + id + '/cuerpo.png', false);
-        for (const n of ['sur', 'norte', 'este', 'oeste']) { this.load('sprites/npc/' + id + '/' + n + '.png', false); for (let k = 1; k <= 4; k++) this.load('sprites/npc/' + id + '/caminar_' + n + '_' + k + '.png', false); }
-      } else for (const n of ['norte', 'este', 'oeste']) this.load('sprites/npc/' + id + '/' + n + '.png', false);   // vistas generadas a partir del sprite de frente
-    }
-    // sprites/protagonistas/<sexo>-<bando>/{sur,norte,este,oeste,ilustracion}.png
+    // sprites/protagonistas/<sexo>-<bando>/{sur,norte,este,oeste,ilustracion}.png (los primeros: se ven nada mas empezar)
     for (const f of ['luz', 'sombra']) for (const s of ['chico', 'chica'])
       for (const n of ['sur', 'norte', 'este', 'oeste', 'ilustracion']) {
-        this.load('sprites/protagonistas/' + s + '-' + f + '/' + n + '.png', false);
+        this.load('sprites/protagonistas/' + s + '-' + f + '/' + n + '.png', false, true);
         // caminata: 4 fotogramas por direccion (caminar_<dir>_1..4.png)
-        if (n !== 'ilustracion') for (let k = 1; k <= 4; k++) this.load('sprites/protagonistas/' + s + '-' + f + '/caminar_' + n + '_' + k + '.png', false);
+        if (n !== 'ilustracion') for (let k = 1; k <= 4; k++) this.load('sprites/protagonistas/' + s + '-' + f + '/caminar_' + n + '_' + k + '.png', false, true);
       }
+    // NPC del reparto: en tu PC se cargan todos ya; en la web, cada uno cuando aparece (npcImage)
+    if (!Paquetes.usar) for (const id in NPC_INFO) this.npc(id);
     if (!location.protocol.startsWith('http')) return;
     fetch('sprites/sprites.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(m => {
       if (!m) return;
@@ -340,15 +332,26 @@ const SpriteImg = {
       for (const id in m) m[id].stages.forEach(st => st.frames.forEach(f => this.load('sprites/' + f, false)));
     }).catch(() => { });
   },
-  load(url, trim) {
+  // sprites/npc/<id>/{mapa,ilustracion}.png (+ direcciones y caminata si los tiene)
+  npcPedidos: {},
+  npc(id, urgente) {
+    if (this.npcPedidos[id] || !NPC_INFO[id]) return;
+    this.npcPedidos[id] = true;
+    const L = n => this.load('sprites/npc/' + id + '/' + n + '.png', false, urgente);
+    L('mapa'); L('ilustracion');
+    // los que tienen direcciones (el rival): <dir>.png, caminar_<dir>_1..4.png y cuerpo.png
+    if (NPC_INFO[id].dirs) {
+      if (NPC_INFO[id].body) L('cuerpo');
+      for (const n of ['sur', 'norte', 'este', 'oeste']) { L(n); for (let k = 1; k <= 4; k++) L('caminar_' + n + '_' + k); }
+    } else for (const n of ['norte', 'este', 'oeste']) L(n);   // vistas generadas a partir del sprite de frente
+  },
+  load(url, trim, urgente) {
     if (url in this.raw) return;
     this.raw[url] = null;
-    const im = new Image();
-    im.onload = () => { this.raw[url] = trim ? this.trim(im) : this.full(im); this.built.clear(); };
-    im.onerror = () => { this.raw[url] = false; };
-    im.src = url;
+    Paquetes.imagen(url, im => { this.raw[url] = trim ? this.trim(im) : this.full(im); this.built.clear(); }, () => { this.raw[url] = false; }, urgente);
   },
-  full(im) { const [c, x] = makeCanvas(im.width, im.height); x.drawImage(im, 0, 0); return { cv: c, w: im.width, h: im.height }; },
+  // (las imagenes que llegan de un paquete ya son un canvas propio: no hace falta copiarlas)
+  full(im) { if (im instanceof HTMLCanvasElement) return { cv: im, w: im.width, h: im.height }; const [c, x] = makeCanvas(im.width, im.height); x.drawImage(im, 0, 0); return { cv: c, w: im.width, h: im.height }; },
   // recorta los bordes transparentes
   trim(im) {
     const [c, x] = makeCanvas(im.width, im.height); x.drawImage(im, 0, 0);
@@ -368,7 +371,11 @@ const SpriteImg = {
   stageOf(m, stage) { return m.stages[Math.min(stage, m.stages.length) - 1]; },
   source(id, stage) {
     const m = this.man[id];
-    if (m) { const st = this.stageOf(m, stage); return this.raw['sprites/' + st.frames[st.frames.length - 1]] || null; }
+    if (m) {
+      const st = this.stageOf(m, stage), u = 'sprites/' + st.frames[st.frames.length - 1], r = this.raw[u];
+      if (!r && Paquetes.estado === 'listo') Paquetes.urgente(u);   // en la web: este eco se pide el primero
+      return r || null;
+    }
     let st = stage;
     while (st >= 1) { const r = this.raw['sprites/' + id + (st === 1 ? '' : '_' + st) + '.png']; if (r) return r; st--; }
     return null;
@@ -526,6 +533,7 @@ function heroImage(kind, faction, hero, dir = 'down', walk = null) {
 // con dir (up/down/left/right) y walk (0..3) usa sus sprites de direccion/caminata si los tiene
 function npcImage(id, kind = 'mapa', dir = null, walk = null) {
   if (!id) return null;
+  SpriteImg.npc(id, true);   // en la web se pide al aparecer por primera vez
   const base = 'sprites/npc/' + id + '/';
   if (kind === 'mapa' && dir) {
     const d = HERO_DIR[dir] || 'sur';

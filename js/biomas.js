@@ -110,7 +110,7 @@ const HOUSE_FX = {
 const Biomas = {
   img: {}, flip: {}, sil: {}, glow: {}, cache: {}, cur: null, parts: [], rustle: {}, lastBio: null,
   init() {
-    const load = id => { const im = new Image(); im.onload = () => { this.img[id] = im; this._n = (this._n || 0) + 1; }; im.src = 'sprites/biomas/' + id + '.png'; };
+    const load = id => Paquetes.imagen('sprites/biomas/' + id + '.png', im => { this.img[id] = im; this._n = (this._n || 0) + 1; }, () => { }, true);
     for (const b of ['luz', 'sombra', 'arena', 'fuego']) for (const k of BIOMA_SPRITES) load(b + '_' + k);
     for (const t of THEME_SPRITES) for (const k of THEME_OBJS) load(t + '_' + k);
   },
