@@ -2,7 +2,7 @@
 // - Codigo (html/js/json): primero la red (siempre la version nueva), si no hay conexion, la copia guardada.
 // - Imagenes y sonidos: la copia guardada al momento y se actualiza por detras.
 // - El servidor online (/api/...) y otras webs nunca se guardan.
-const VERSION = 'equia-v1';
+const VERSION = 'equia-v2';
 const BASICOS = ['./', './index.html', './manifest.webmanifest', './iconos/icono-192.png'];
 
 self.addEventListener('install', e => {
@@ -16,7 +16,9 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || url.origin !== self.location.origin || url.pathname.includes('/api/') || url.pathname.endsWith('/healthz')) return;
   const codigo = /\.(html|js|json|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
   if (codigo) {
-    e.respondWith(fetch(req).then(r => {
+    // cache 'no-cache': pregunta siempre al servidor si hay version nueva (si no la hay, responde 304 sin descargar nada);
+    // sin esto la cache del navegador servia el codigo viejo hasta 10 minutos despues de actualizar la web
+    e.respondWith(fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' }).then(r => {
       if (r.ok) { const copia = r.clone(); caches.open(VERSION).then(c => c.put(req, copia)); }
       return r;
     }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match('./index.html'))));
