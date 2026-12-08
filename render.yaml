@@ -6,6 +6,7 @@ services:
     name: equia
     runtime: docker
     plan: free
+    region: frankfurt          # junto a la base de datos de Neon (Frankfurt): respuestas mas rapidas desde Europa
     healthCheckPath: /healthz
     envVars:
       - key: DATABASE_URL        # cadena de conexion de Neon (postgresql://...)
