@@ -15,7 +15,8 @@ const SERVIDOR = (() => {
   return local || !cfg ? '' : cfg;
 })();
 const Online = {
-  available: location.protocol.startsWith('http') || !!SERVIDOR,
+  // en la web hace falta la direccion del servidor (js/config.js); en tu PC se usa el local
+  available: !!SERVIDOR || (location.protocol.startsWith('http') && /^(localhost|127\.0\.0\.1|\[::1\]|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)),
   connected: false, online: 0, pvp: null, rank: null, date: null, towerPlayed: false, towerFloor: 0, lastEnd: null, despierto: false,
   async call(path, body, timeout = 8000) {
     if (!this.available) return null;
