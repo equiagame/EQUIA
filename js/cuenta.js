@@ -110,13 +110,13 @@ const Copias = {
     return true;
   },
   leer(texto) {
-    const s = JSON.parse(texto);
+    let s; try { s = JSON.parse(texto); } catch (e) { throw new Error('no parece una partida de EQUIA'); }
     if (!s || typeof s !== 'object' || !Array.isArray(s.team) || !s.team.length) throw new Error('no parece una partida de EQUIA');
     return s;
   },
   async usar(s, origen) {
     const actual = Store.load();
-    if (actual) { const a = await G.ask('', ['Copia: ' + Nube.desc(s) + '.', 'Se reemplazará la partida actual (' + Nube.desc(actual) + '), que queda como respaldo. ¿Continuar?'], ['Sí, cargarla', 'No']); if (a !== 0) return false; }
+    if (actual) { const a = await G.ask('', [origen + ': ' + Nube.desc(s) + '.', 'Se reemplazará la partida actual (' + Nube.desc(actual) + '), que queda como respaldo. ¿Continuar?'], ['Sí, cargarla', 'No']); if (a !== 0) return false; }
     Nube.respaldar(actual);
     delete s.online; s.savedAt = Date.now();
     Store.save(s); Game.save = null; Game.load();
@@ -164,7 +164,7 @@ class CuentaScene {
   }
   async prepararGoogle() {
     if (Cuenta.get()) { Capa.ocultar(); return; }
-    if (!Online.available) { this.gOk = false; this.msgG = 'Para iniciar sesión, abre el juego desde su web o con JUGAR.bat.'; return; }
+    if (!Online.available) { this.gOk = false; this.msgG = location.protocol.startsWith('http') ? 'El inicio de sesión con Google aún no está disponible en esta web.' : 'Para iniciar sesión, abre el juego desde su web o con JUGAR.bat.'; return; }
     this.msgG = 'Conectando con el servidor...';
     const cfg = await Cuenta.cargarConfig();
     if (Scenes.top() !== this || Cuenta.get()) return;

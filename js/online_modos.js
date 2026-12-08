@@ -40,7 +40,7 @@ class OnlineScene {
   constructor() { this.t = 0; this.state = 'connect'; this.status = 'Conectando...'; this.ranking = null; this.waitT = 0; }
   enter() { Music.play('tower', { restart: true }); this.connect(); }
   async connect() {
-    if (!Online.available) { this.status = 'Abre el juego desde su servidor (JUGAR.bat o la web) para jugar online.'; this.state = 'off'; this.buildMenu(); return; }
+    if (!Online.available) { this.status = location.protocol.startsWith('http') ? 'El modo online aún no está disponible en esta web.' : 'Abre el juego desde su servidor (JUGAR.bat o la web) para jugar online.'; this.state = 'off'; this.buildMenu(); return; }
     if (!Online.despierto) this.status = 'Conectando... (si el servidor estaba dormido, tarda hasta un minuto)';
     const r = await Online.hello();
     if (!r) { this.status = 'No se pudo conectar con el servidor.'; this.state = 'off'; }

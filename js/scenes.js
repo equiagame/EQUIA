@@ -214,7 +214,9 @@ class TitleScene {
     items.push({ label: 'CUENTA Y PARTIDA', v: 'cuenta', color: '#8fd3ff' });
     items.push({ label: 'OPCIONES', v: 'opts' });
     items.push({ label: 'CRÉDITOS', v: 'credits' });
-    this.menu = new Menu(items, { x: W / 2 - 70, y: 162, w: 140, rowH: 12, cancel: false, pad: 7 });
+    // al volver de otra pantalla el cursor sigue donde estaba
+    const prev = this.menu && this.menu.item && this.menu.item.v, start = Math.max(0, items.findIndex(it => it.v === prev));
+    this.menu = new Menu(items, { x: W / 2 - 70, y: 162, w: 140, rowH: 12, cancel: false, pad: 7, start });
   }
   update(dt) {
     this.t += dt; this.wt -= dt;
@@ -856,8 +858,8 @@ function drawEcoDetail(c, e, x) {
   {
     const w = W - x - 6;
     drawBox(c, x, 8, w, 254);
-    drawFondoTipo(c, e, x + 5, 12, 102, 98);
-    drawEcoFit(c, e, x + 9, 16, 94, 90);
+    drawFondoTipo(c, e, x + 5, 12, 102, 94);   // (acaba en y=106: deja sitio a "Objeto" debajo)
+    drawEcoFit(c, e, x + 9, 16, 94, 86);
     Font.draw(c, ecoName(e), x + 110, 20, COL.hi, COL.shadow, 2);
     drawElTags(c, ecoEls(e), x + 110, 42);
     Font.draw(c, 'Etapa ' + e.stage + ' · Nivel ' + e.level, x + 110, 58, COL.text, COL.shadow);
@@ -895,7 +897,7 @@ class EcoDataScene {
   draw(c) {
     drawBgPattern(c);
     Font.draw(c, 'DATOS', 12, 12, COL.hi, COL.shadow);
-    Font.wrap('A o B: volver a la Reserva', 80).forEach((l, i) => Font.draw(c, l, 12, 28 + i * 10, COL.dim));
+    Font.wrap('A o B: volver', 80).forEach((l, i) => Font.draw(c, l, 12, 28 + i * 10, COL.dim));
     drawEcoDetail(c, this.e, 96);
   }
 }
@@ -993,15 +995,15 @@ class ReserveScene {
   }
   draw(c) {
     drawBgPattern(c);
-    Font.draw(c, 'RESERVA DE ECOS', 12, 10, COL.hi, COL.shadow);
-    Font.draw(c, this.pick ? 'Elige con quién intercambiarlo (o un hueco vacío)' : 'Elige un eco para moverlo o ver sus datos', 12, 22, COL.dim);
-    Font.draw(c, 'EQUIPO (' + Game.save.team.length + '/' + TEAM_MAX + ')', 14, 32, COL.text, COL.shadow);
+    Font.draw(c, 'RESERVA DE ECOS', 12, 6, COL.hi, COL.shadow);
+    Font.draw(c, this.pick ? 'Elige con quién intercambiarlo (o un hueco vacío)' : 'Elige un eco para moverlo o ver sus datos', 12, 18, COL.dim);
+    Font.draw(c, 'EQUIPO (' + Game.save.team.length + '/' + TEAM_MAX + ')', 14, 30, COL.text, COL.shadow);
     for (let k = 0; k < TEAM_MAX; k++) {
       const e = Game.save.team[k], sel = this.side === 0 && this.i === k, picked = this.pick && this.pick.side === 0 && this.pick.i === k;
       if (e) drawEcoCardS(c, e, 10, 40 + k * 37, 210, 35, sel || picked, picked ? 'ELEGIDO' : null);
       else { drawBox(c, 10, 40 + k * 37, 210, 35, sel ? 'gold' : 'clear'); Font.center(c, '(vacío)', 115, 54 + k * 37, COL.dim); }
     }
-    Font.draw(c, 'RESERVA (' + Game.save.reserve.length + ')', 236, 32, COL.text, COL.shadow);
+    Font.draw(c, 'RESERVA (' + Game.save.reserve.length + ')', 236, 30, COL.text, COL.shadow);
     const [s0, s1] = this.visibleRange();
     for (let k = s0; k < s1; k++) {
       const e = Game.save.reserve[k], y = 40 + (k - s0) * 28, sel = this.side === 1 && this.i === k, picked = this.pick && this.pick.side === 1 && this.pick.i === k;
@@ -1360,7 +1362,7 @@ class TowerScene {
       let c;
       while (true) {
         const sp = towerSiguientePremio(floor);
-        c = await G.ask('', 'Has llegado al piso ' + floor + '.' + (sp ? ' Próximo premio en el piso ' + sp.piso + '.' : '') + ' ¿Seguir subiendo?', ['¡Subir!', 'Objetos y orden', 'Retirarse']);
+        c = await G.ask('', 'Has superado el piso ' + floor + '.' + (sp ? ' Próximo premio en el piso ' + sp.piso + '.' : '') + ' ¿Seguir subiendo?', ['¡Subir!', 'Objetos y orden', 'Retirarse']);
         if (c !== 1) break;
         // cambiar objetos y orden de los mismos ecos (no se pueden meter ecos nuevos a mitad de la torre)
         const vida = new Map(elegidos.map((e, i) => [e, team[i]]));

@@ -446,7 +446,7 @@ class BattleScene {
   openMain() {
     this.state = 'main'; this.msg = '¿Qué hará ' + this.myMon.name + '?'; this.msgChars = 999;
     const items = [{ label: 'LUCHAR' }, { label: 'EQUIPO' }, { label: 'MOCHILA', disabled: !!this.o.noItems }, { label: this.kind === 'wild' ? 'HUIR' : 'RENDIRSE', disabled: !this.o.canRun && !this.o.canForfeit }, { label: 'DATOS' }];
-    this.menu = new Menu(items, { x: 300, y: 196, w: 174, cols: 2, rowH: 16, colW: 80, cancel: false, pad: 9 });
+    this.menu = new Menu(items, { x: 300, y: 196, w: 174, cols: 2, rowH: 16, colW: 80, cancel: false, pad: 9, start: items[this.mainSel] && !items[this.mainSel].disabled ? this.mainSel : 0 });
     this.timer = this.o.online ? 60 : 0;
   }
   openMoves() {
@@ -770,6 +770,7 @@ class BattleScene {
     if (!r) return;
     if (this.state === 'main') {
       if (r.type !== 'select') return;
+      this.mainSel = r.index;   // al volver (cancelar, siguiente turno) el cursor sigue en la misma opcion
       if (r.index === 0) this.openMoves();
       else if (r.index === 1) this.openParty(false);
       else if (r.index === 2) this.openBag();

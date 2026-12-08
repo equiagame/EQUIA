@@ -255,7 +255,7 @@ class NameEntryScene {
     if (!this.transparent) { c.fillStyle = '#140e26'; c.fillRect(0, 0, W, H); drawBgPattern(c); }
     drawBox(c, 60, 14, W - 120, 84);
     Font.center(c, this.title, W / 2, 24, COL.hi, COL.shadow);
-    if (this.preview) this.preview(c, 96, 58);
+    if (this.preview) this.preview(c, 134, 58);   // centrado entre el borde de la caja y el campo de texto
     // campo de texto
     const fx = 150, fy = 52;
     c.fillStyle = '#120c22'; c.fillRect(fx, fy, 180, 20); c.fillStyle = '#3a2f6a'; c.fillRect(fx + 1, fy + 1, 178, 18);
