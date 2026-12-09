@@ -167,12 +167,12 @@ class CuentaScene {
     if (!Online.available) { this.gOk = false; this.msgG = location.protocol.startsWith('http') ? 'El inicio de sesión con Google aún no está disponible en esta web.' : 'Para iniciar sesión, abre el juego desde su web o con JUGAR.bat.'; return; }
     this.msgG = 'Conectando con el servidor...';
     const cfg = await Cuenta.cargarConfig();
-    if (Scenes.top() !== this || Cuenta.get()) return;
+    if (Scenes.top() !== this || Cuenta.get() || this.modo === 'archivo') return;
     if (!cfg) { this.gOk = false; this.msgG = 'No se pudo conectar con el servidor.'; return; }
     if (!cfg.googleClientId) { this.gOk = false; this.msgG = 'Este servidor no tiene activado el inicio de sesión con Google.'; return; }
     try {
       const g = await Cuenta.cargarGoogle();
-      if (Scenes.top() !== this) return;
+      if (Scenes.top() !== this || this.modo === 'archivo') return;
       g.accounts.id.initialize({ client_id: cfg.googleClientId, callback: r => this.conCredencial(r.credential), ux_mode: 'popup', auto_select: false, itp_support: true, use_fedcm_for_prompt: true });
       const div = document.createElement('div');
       Capa.mostrar(div, W / 2, 92);
@@ -215,6 +215,8 @@ class CuentaScene {
     const r = this.menu.update(); if (!r) return;
     const v = r.type === 'cancel' ? 'back' : r.item.v;
     if (v === 'back') { Capa.ocultar(); Scenes.pop(); return; }
+    // fuera del try: su finally vuelve a poner el boton de Google y taparia el de elegir archivo
+    if (v === 'cargar') { this.elegirArchivo(); return; }
     this.busy = true;
     try {
       if (v === 'subir') { this.msg = 'Guardando en la nube...'; Nube.bloqueado = false; const x = await Nube.subir(); this.msg = ''; await G.say('', [x && x.ok ? '¡Partida guardada en tu cuenta!' : x && x.error === 'older' ? 'En tu cuenta hay una partida más reciente de otro dispositivo. Usa TRAER PARTIDA DE LA NUBE o vuelve al título para elegir.' : 'No se pudo guardar ahora. Se volverá a intentar sola.']); }
@@ -227,7 +229,6 @@ class CuentaScene {
         }
       }
       if (v === 'descargar') await G.say('', Copias.descargar() ? ['Copia descargada. Guárdala bien: con CARGAR COPIA puedes usarla en cualquier móvil o PC.'] : ['No hay ninguna partida que copiar.']);
-      if (v === 'cargar') { this.busy = false; this.elegirArchivo(); return; }
       if (v === 'respaldo') { const s = Nube.respaldo(); if (s) await Copias.usar(s, 'Respaldo'); }
       if (v === 'salir') {
         const a = await G.ask('', '¿Cerrar la sesión de Google en este dispositivo? Tu partida sigue guardada en tu cuenta.', ['Cerrar sesión', 'No']);
