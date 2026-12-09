@@ -9,3 +9,5 @@ Cora/
 Lena/
 __pycache__/
 _respaldo_sprites_bordes/
+# EQUIA.exe se construye aqui (herramientas/crear_exe.py) y se publica en GitHub Releases
+compilar/

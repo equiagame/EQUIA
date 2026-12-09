@@ -10,6 +10,7 @@ const Paquetes = {
   usar: (() => {
     const q = new URLSearchParams(location.search).get('paquetes');
     if (q === '1') return true;
+    if (typeof EQUIA_CONFIG !== 'undefined' && EQUIA_CONFIG.app === 'pc') return true;   // EQUIA.exe solo lleva los paquetes
     if (q === '0' || !location.protocol.startsWith('http')) return false;
     return !/^(localhost|127\.|\[::1\]|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname);
   })(),

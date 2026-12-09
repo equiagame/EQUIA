@@ -36,6 +36,11 @@
   <div class="tbtn" data-k="b"     style="right:96px; bottom:30px; width:56px; height:56px;">B</div>
   <div class="tbtn" data-k="run"   style="right:20px; bottom:10px; width:44px; height:44px; font-size:11px;">RUN</div>
 </div>
+<script>
+// aviso de "instalar app" del navegador: se guarda para la opcion INSTALAR EL JUEGO del titulo
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.__equiaInstalar = e; });
+addEventListener('appinstalled', () => { window.__equiaInstalar = null; });
+</script>
 <script src="js/config.js"></script>
 <script src="js/paquetes.js"></script>
 <script src="js/core.js"></script>
@@ -82,6 +87,7 @@
 <script src="js/preparacion.js"></script>
 <script src="js/online_modos.js"></script>
 <script src="js/cuenta.js"></script>
+<script src="js/instalar.js"></script>
 <script src="js/misiones_ui.js"></script>
 <script src="js/mapa_region.js"></script>
 <script src="js/encuentros.js"></script>

@@ -12,6 +12,8 @@ const SERVIDOR = (() => {
   // pruebas en tu PC: ?servidor=http://127.0.0.1:PUERTO (solo se acepta un servidor de este mismo PC)
   const p = new URLSearchParams(location.search).get('servidor');
   if (local && p && /^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(p)) return p;
+  // programa de Windows (EQUIA.exe): sirve el juego en tu PC, pero el online es el publicado
+  if (typeof EQUIA_CONFIG !== 'undefined' && EQUIA_CONFIG.app === 'pc') return cfg;
   return local || !cfg ? '' : cfg;
 })();
 const Online = {

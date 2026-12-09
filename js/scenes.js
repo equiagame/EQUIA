@@ -214,9 +214,11 @@ class TitleScene {
     items.push({ label: 'CUENTA Y PARTIDA', v: 'cuenta', color: '#8fd3ff' });
     items.push({ label: 'OPCIONES', v: 'opts' });
     items.push({ label: 'CRÉDITOS', v: 'credits' });
+    if (typeof Instalar !== 'undefined' && Instalar.ofrecer()) items.push({ label: 'INSTALAR EL JUEGO', v: 'instalar', color: '#ffd166' });
     // al volver de otra pantalla el cursor sigue donde estaba
     const prev = this.menu && this.menu.item && this.menu.item.v, start = Math.max(0, items.findIndex(it => it.v === prev));
-    this.menu = new Menu(items, { x: W / 2 - 70, y: 162, w: 140, rowH: 12, cancel: false, pad: 7, start });
+    this.menu = new Menu(items, { x: W / 2 - 70, y: 162 - Math.max(0, items.length - 7) * 12, w: 140, rowH: 12, cancel: false, pad: 7, start });
+    if (typeof Instalar !== 'undefined') Instalar.descargarTodo();
   }
   update(dt) {
     this.t += dt; this.wt -= dt;
@@ -249,6 +251,7 @@ class TitleScene {
     if (v === 'cuenta') Scenes.push(new CuentaScene());
     if (v === 'opts') Scenes.push(new OptionsScene());
     if (v === 'credits') { await Scenes.run(new CreditsScene()); Music.play('title'); }
+    if (v === 'instalar') { await Instalar.elegir(); this.buildMenu(); }
   }
   draw(c) {
     SkyFX.draw(c, this.t);
@@ -262,9 +265,10 @@ class TitleScene {
     Font.right(c, 'Z/Enter: aceptar  X/Esc: volver', W - 6, H - 10, COL.dim);
     // sin partida: si el juego no se ha abierto con JUGAR.bat, la partida guardada esta en otra "direccion"
     if (this.nube) Font.center(c, 'Comprobando tu partida en la nube...', W / 2, 150, '#8fd3ff', COL.shadow);
+    else if (typeof Instalar !== 'undefined' && Instalar.dibujar(c, 1 / 60)) { /* progreso de la descarga sin internet */ }
     else if (typeof Cuenta !== 'undefined' && Cuenta.get()) Font.draw(c, 'Cuenta de Google · nube', 6, H - 20, '#8fd3ff');
-    // (solo jugando en tu PC: en la web cada jugador tiene su partida y su cuenta)
-    const enPC = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    // (solo jugando en tu PC con JUGAR.bat: en la web y en EQUIA.exe cada jugador tiene su partida y su cuenta)
+    const enPC = !(typeof Instalar !== 'undefined' && Instalar.esPC) && (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname));
     if (enPC && !this.nube && !(typeof Cuenta !== 'undefined' && Cuenta.get()) && this.menu && !this.menu.items.some(i => i.v === 'cont')) {
       const file = location.protocol === 'file:', otra = !file && location.host !== 'localhost:8080';
       if (file || otra) {
